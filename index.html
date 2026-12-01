@@ -2,580 +2,1081 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>남녕인의 집 시제품</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>남녕고등학교 총동문회 남녕경제인협의회</title>
+<meta name="description" content="동문 기업 찾기 · 남녕인의 집 · 위원회 활동현황 · 동문회관 건립">
+<meta name="theme-color" content="#0b3a5c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="남녕경제인협의회">
+<meta property="og:description" content="남녕고등학교 총동문회 · 남녕인의 힘으로 함께 만드는 미래">
+<meta property="og:image" content="https://stevechung-solmeaz.github.io/namnyeong/img/og.png">
+<meta property="og:url" content="https://stevechung-solmeaz.github.io/namnyeong/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="남녕경제인">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <style>
-:root{
-  /* 현무암 남색 + 감귤 포인트 · 휴대폰 한 화면 앱, 하단 탭 이동 */
-  --ink:#14233a;
-  --basalt:#1f3a5c;
-  --tangerine:#e2711d;
-  --paper:#f4f5f2;
-  --card:#ffffff;
-  --line:#dde1dc;
-  --muted:#5e6b78;
-  --ok:#2e7d4f;
-  --warn:#b7791f;
-  --bad:#b23a3a;
-  --display:"Gowun Batang", "Nanum Myeongjo", serif;
-  --body:"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  color-scheme: light;
-}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{background:#dfe3dd;color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+:root{
+  --ink:#111a24; --navy:#0b3a5c; --navy2:#15507c; --navy-soft:#e8eff5;
+  --paper:#ffffff; --card:#ffffff; --line:#e1e5ea; --muted:#5b6672;
+  --ok:#2e7d4f; --warn:#9a6a12; --bad:#b23a3a;
+  --f:"Jua","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  color-scheme:light;
+}
+html,body{margin:0;height:100%}
+body{background:#eef1f4;color:var(--ink);font-family:var(--f);font-size:15.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
+b,strong,h1,h2,h3,.nm,.brand{-webkit-text-stroke:.25px currentColor;font-weight:400}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:3px solid var(--tangerine);outline-offset:2px}
-.app{max-width:440px;margin:0 auto;height:100%;display:flex;flex-direction:column;background:var(--paper);box-shadow:0 0 40px rgba(20,35,58,.12);position:relative}
-.demo{background:var(--ink);color:#f4d9c2;font-size:12px;padding:6px 16px;display:flex;justify-content:space-between;gap:8px}
-.demo b{color:#fff;font-weight:500}
-header.top{background:var(--basalt);color:#fff;padding:14px 16px 16px}
-.top .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.brand{font-family:var(--display);font-size:22px;font-weight:700;letter-spacing:-.5px;margin:0}
-.sub{font-size:12px;opacity:.8;margin-top:2px}
-.modebtn{background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;white-space:nowrap}
-.modebtn.on{background:var(--tangerine);border-color:var(--tangerine)}
-.search{margin-top:12px;display:flex;gap:8px}
-.search input{flex:1;min-width:0;border:0;border-radius:10px;padding:11px 12px;background:#fff}
-main{flex:1;overflow-y:auto;padding:16px 16px 24px;display:flex;flex-direction:column;gap:18px}
-h2{font-family:var(--display);font-size:18px;margin:0;text-wrap:balance}
-h3{font-size:15px;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--navy2);outline-offset:2px}
+.sr{position:absolute;left:-9999px}
+.app{max-width:440px;margin:0 auto;height:100%;display:flex;flex-direction:column;background:var(--paper);box-shadow:0 0 40px rgba(11,58,92,.10);position:relative;overflow:hidden}
+.demo{background:var(--navy-soft);color:var(--navy);font-size:12.5px;padding:6px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.modebtn{background:#fff;border:1px solid var(--navy);color:var(--navy);border-radius:999px;padding:3px 11px;font-size:12px;white-space:nowrap}
+.modebtn.on{background:var(--navy);color:#fff}
+header.top{background:#fff;padding:14px 18px 10px;border-bottom:1px solid var(--line)}
+header.top .row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.kicker{font-size:20px;color:var(--navy);line-height:1.2;-webkit-text-stroke:.25px currentColor}
+.brand{font-size:28px;line-height:1.15;margin:2px 0 0;color:var(--ink);letter-spacing:-.5px}
+.sub{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:3px}
+.iconbtn{background:none;border:0;padding:4px;color:var(--ink);position:relative;width:38px;height:38px;display:grid;place-items:center}
+.iconbtn svg{width:26px;height:26px}
+.iconbtn .cnt{position:absolute;top:2px;right:0;min-width:17px;height:17px;border-radius:999px;background:#d9443a;color:#fff;font-size:10.5px;display:grid;place-items:center;padding:0 4px;border:2px solid #fff}
+.iconbtn .dot{position:absolute;top:6px;right:7px;width:8px;height:8px;border-radius:50%;background:var(--ok);border:2px solid #fff}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+main{flex:1;overflow-y:auto;padding:16px 18px 24px;display:flex;flex-direction:column;gap:18px}
 .sechead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.link{background:none;border:0;color:var(--basalt);font-size:13px;padding:0;text-decoration:underline}
-.muted{color:var(--muted);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+h2{font-size:20px;margin:0}
+h3{font-size:16.5px;margin:0}
+.link{background:none;border:0;color:var(--navy);font-size:13.5px;padding:0;text-decoration:underline}
+.muted{color:var(--muted);font-size:13.5px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px}
+.stack{display:flex;flex-direction:column;gap:10px}
 .list{display:flex;flex-direction:column;gap:10px}
-.biz{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;width:100%}
-.biz .ic{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:18px;color:#fff}
-.biz .nm{font-weight:700;font-size:15px}
-.biz .meta{font-size:12.5px;color:var(--muted)}
+.hero{background:var(--navy);color:#fff;border-radius:18px;padding:22px 20px}
+.hero .t{font-size:24px;line-height:1.25;margin:0}
+.hero .s{font-size:14px;opacity:.85;margin-top:8px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cat{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:10px 10px 14px;text-align:left;display:flex;flex-direction:column;gap:6px;min-width:0}
+.cat img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block;background:var(--navy-soft)}
+.cat .nm{font-size:17px;line-height:1.25;margin-top:6px}
+.cat .nm em{font-style:normal;color:var(--navy)}
+.cat .d{font-size:12.5px;color:var(--muted)}
+.cat .tg{align-self:flex-start;background:var(--navy-soft);color:var(--navy);border-radius:999px;padding:3px 10px;font-size:12px}
+.newsbox{background:#f3f5f7;border-radius:18px;padding:16px 16px 6px}
+.newsbox .notice{border-bottom-color:#e2e6ea}
+.pagehead{background:var(--navy);color:#fff;border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.pagehead .no{font-size:30px;line-height:1;opacity:.55}
+.pagehead .t{font-size:21px;line-height:1.2}
+.pagehead .s{font-size:12.5px;opacity:.85;margin-top:3px}
+.subtabs{display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy-soft);border-radius:12px;padding:4px;gap:4px}
+.subtabs button{border:0;background:none;border-radius:9px;padding:8px 2px;font-size:14.5px;color:var(--navy);white-space:nowrap}
+.subtabs button.on{background:var(--navy);color:#fff}
+.biz{display:grid;grid-template-columns:46px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;text-align:left;width:100%}
+.biz .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:19px;color:#fff;background:var(--navy)}
+.biz .nm{font-size:15.5px}
+.biz .meta{font-size:12.5px;color:var(--muted);display:block}
 .biz .dist{font-size:12px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
-.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;border-radius:999px;padding:2px 8px;font-weight:500;white-space:nowrap}
-.pill.cert{background:#fdecdf;color:#a4500f}
-.pill.reg{background:#e9edf1;color:var(--muted)}
-.pill.mil{background:#e5f1ea;color:var(--ok)}
+.pills{display:flex;gap:4px;flex-wrap:wrap;margin-top:3px}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.pill.cert{background:var(--navy);color:#fff}
+.pill.reg{background:#edf0f3;color:var(--muted)}
+.pill.mil{background:var(--navy-soft);color:var(--navy)}
 .pill.wait{background:#fbf0d9;color:var(--warn)}
-.pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scroll-snap-type:x mandatory}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;font-size:13.5px;scroll-snap-align:start}
-.chip.on{background:var(--basalt);border-color:var(--basalt);color:#fff}
-.hscroll{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
-.mini{flex:none;width:200px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left}
-.mini .nm{font-weight:700;margin-top:6px}
-.banner{background:var(--ink);color:#fff;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px;text-align:left;border:0;width:100%}
-.banner .k{color:#f6b27a;font-size:12px}
+.pill.bad{background:#f6e3e3;color:var(--bad)}
+.pill.ok{background:#e3f1e8;color:var(--ok)}
+.chips,.hscroll{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar,.hscroll::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font-size:14px;scroll-snap-align:start}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.mini{flex:none;width:200px;text-align:left;scroll-snap-align:start}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
-.tile .n{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.tile .n{font-size:26px;line-height:1.2;color:var(--navy);font-variant-numeric:tabular-nums}
 .tile .l{font-size:12.5px;color:var(--muted)}
-nav.tabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--card)}
-nav.tabs.admin{grid-template-columns:repeat(4,1fr)}
-nav.tabs button{background:none;border:0;padding:9px 2px 11px;font-size:11.5px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px}
-nav.tabs button svg{width:22px;height:22px}
-nav.tabs button.on{color:var(--basalt);font-weight:700}
-nav.tabs button.on svg{stroke:var(--tangerine)}
-.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
-.seg button{border:0;background:none;padding:7px 12px;font-size:13px}
-.seg button.on{background:var(--basalt);color:#fff}
-select.f{border:1px solid var(--line);border-radius:10px;padding:7px 8px;background:var(--card);font-size:13px;max-width:100%}
-.mapwrap{background:#cfe0ea;border-radius:12px;border:1px solid var(--line);overflow:hidden}
+nav.tabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:#fff;padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{background:none;border:0;padding:8px 2px 10px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.2}
+nav.tabs svg{width:22px;height:22px}
+nav.tabs button.on{color:var(--navy)}
+nav.tabs button.on svg{stroke-width:2.4}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;max-width:100%;overflow-x:auto}
+.seg button{border:0;background:none;padding:6px 12px;font-size:14px;white-space:nowrap}
+.seg button.on{background:var(--navy);color:#fff}
+select.f,input.f{border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;background:#fff;font-size:14px;max-width:100%}
+.mapwrap{background:#dbe7f0;border-radius:14px;border:1.5px solid var(--line);overflow:hidden}
 .mapwrap svg{display:block;width:100%;height:auto}
-.mapnote{font-size:11.5px;color:var(--muted);padding:6px 10px;background:var(--card);border-top:1px solid var(--line)}
+.mapnote{font-size:12px;color:var(--muted);padding:6px 10px;background:#fff;border-top:1px solid var(--line)}
 .pin{cursor:pointer}
-.detail-hero{border-radius:12px;padding:18px;color:#fff;display:flex;flex-direction:column;gap:6px}
-.detail-hero .nm{font-family:var(--display);font-size:24px;font-weight:700;line-height:1.25}
-.kv{display:grid;grid-template-columns:76px 1fr;gap:8px 10px;font-size:14px}
+.detail-hero{border-radius:16px;padding:18px;color:#fff;display:flex;flex-direction:column;gap:6px;background:var(--navy)}
+.detail-hero .pill.cert{background:#fff;color:var(--navy)}
+.detail-hero .nm{font-size:25px;line-height:1.25}
+.kv{display:grid;grid-template-columns:76px 1fr;gap:8px 10px;font-size:14.5px;margin:0}
 .kv dt{color:var(--muted)}
-.kv dd{margin:0}
+.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:11px 10px;font-size:14px;font-weight:500;text-align:center}
-.btn.pri{background:var(--tangerine);border-color:var(--tangerine);color:#fff}
-.btn.dark{background:var(--basalt);border-color:var(--basalt);color:#fff}
+.btn{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 10px;font-size:15px;text-align:center;text-decoration:none;color:inherit}
+.btn.sm{padding:6px 10px;font-size:13.5px}
+.btn.pri,.btn.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.pri{background:var(--navy2);border-color:var(--navy2)}
+.btn.danger{color:var(--bad);border-color:#e7c7c7}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-.benefit{background:#fff6ef;border:1px solid #f3cfb2;border-radius:12px;padding:12px}
-.benefit .k{font-size:12px;color:#a4500f;font-weight:700}
-.back{background:none;border:0;padding:0;color:var(--basalt);font-size:14px;align-self:flex-start}
-.qrland{background:var(--tangerine);color:#fff;border-radius:12px;padding:10px 12px;font-size:13px}
-form .fld{display:flex;flex-direction:column;gap:4px}
-form label{font-size:13px;font-weight:500}
-form input[type=text],form input[type=tel],form select,form textarea{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;width:100%}
-form textarea{min-height:70px;resize:vertical}
-.check{display:flex;gap:8px;align-items:flex-start;font-size:13.5px}
-.check input{margin-top:3px;width:18px;height:18px;flex:none}
-.consent{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.benefit{background:var(--navy-soft);border-radius:14px;padding:12px 14px}
+.benefit .k{font-size:12.5px;color:var(--navy)}
+.back{background:none;border:0;padding:0;color:var(--navy);font-size:15px;align-self:flex-start}
+.qrland{background:var(--navy);color:#fff;border-radius:12px;padding:10px 12px;font-size:13.5px}
+.fld{display:flex;flex-direction:column;gap:4px}
+form label,.fld>span{font-size:14px}
+form input[type=text],form input[type=tel],form input[type=number],form select,form textarea{border:1.5px solid var(--line);border-radius:10px;padding:10px;background:#fff;width:100%}
+form textarea{min-height:80px;resize:vertical}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+.check input{margin-top:4px;width:18px;height:18px;flex:none}
+.consent{border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#fff;display:flex;flex-direction:column;gap:8px}
 .req{color:var(--bad)}
-.err{color:var(--bad);font-size:13px}
-.plaque{background:linear-gradient(160deg,#1f3a5c,#14233a);color:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;border:3px solid #c9a46a;box-shadow:inset 0 0 0 4px #14233a,inset 0 0 0 5px #c9a46a}
-.plaque .t1{font-size:11px;letter-spacing:2px;color:#e9d4ac}
-.plaque .t2{font-family:var(--display);font-size:30px;font-weight:700;letter-spacing:2px}
-.plaque .bn{font-size:16px;font-weight:700}
-.plaque .qr{background:#fff;padding:8px;border-radius:6px;width:176px;height:176px;display:grid;place-items:center}
+.err{color:var(--bad);font-size:13.5px}
+.lock{border:1.5px dashed #b9c4cf;border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.plaque{background:var(--navy);color:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;border:6px double #c9d8e6}
+.plaque .t1{font-size:12px;letter-spacing:2px;color:#c9d8e6}
+.plaque .t2{font-size:30px;letter-spacing:2px}
+.plaque .bn{font-size:17px}
+.plaque .qr{background:#fff;padding:10px;border-radius:8px}
 .plaque .qr img,.plaque .qr canvas{display:block}
-.plaque .no{font-size:12px;color:#e9d4ac;font-variant-numeric:tabular-nums}
-.bar{height:8px;background:#e6e9e4;border-radius:999px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--tangerine);border-radius:999px}
+.plaque .no{font-size:12px;color:#c9d8e6;font-variant-numeric:tabular-nums}
+.bar{height:9px;background:#e6ebf0;border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy);border-radius:999px}
+.bar.lt i{background:#7fa3c0}
 .gate{display:flex;flex-direction:column;gap:10px}
-.gate .row{display:flex;justify-content:space-between;font-size:13px;font-variant-numeric:tabular-nums}
-table.t{width:100%;border-collapse:collapse;font-size:13px}
-table.t th,table.t td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
-table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
-table.t th{color:var(--muted);font-weight:500}
-.steps{display:flex;flex-direction:column;gap:6px}
-.toast{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;font-size:13.5px;max-width:90%;z-index:20;box-shadow:0 6px 20px rgba(0,0,0,.2)}
-.modal{position:absolute;inset:0;background:rgba(20,35,58,.55);display:flex;align-items:flex-end;z-index:30}
-.sheet{background:var(--paper);width:100%;max-height:88%;overflow-y:auto;border-radius:16px 16px 0 0;padding:16px;display:flex;flex-direction:column;gap:12px}
-.sheet textarea{width:100%;min-height:200px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:8px}
+.gate .row{display:flex;justify-content:space-between;font-size:13.5px;font-variant-numeric:tabular-nums}
+.hbar{display:grid;grid-template-columns:86px 1fr 86px;gap:8px;align-items:center;font-size:13.5px}
+.hbar .v{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:13.5px}
+table.t th,table.t td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t th{color:var(--muted);font-weight:400}
+.timeline{display:flex;flex-direction:column;margin:4px 0 0;padding:0;list-style:none}
+.timeline li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding-bottom:14px;position:relative}
+.timeline li:before{content:"";position:absolute;left:10px;top:20px;bottom:0;width:2px;background:var(--line)}
+.timeline li:last-child:before{display:none}
+.timeline .b{width:22px;height:22px;border-radius:50%;border:2px solid var(--navy);background:#fff;display:grid;place-items:center;font-size:11px;color:var(--navy)}
+.timeline li.done .b{background:var(--navy);color:#fff}
+.timeline li.now .b{background:var(--navy-soft)}
+.post{display:flex;flex-direction:column;gap:4px;text-align:left;width:100%}
+.post .h{display:flex;gap:6px;align-items:center}
+.comment{border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.big{font-size:30px;color:var(--navy);line-height:1.1;font-variant-numeric:tabular-nums}
+.amts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.amts label{border:1.5px solid var(--line);border-radius:10px;padding:8px 2px;text-align:center;font-size:14px;position:relative}
+.amts input{position:absolute;opacity:0}
+.amts label:has(input:checked){background:var(--navy);border-color:var(--navy);color:#fff}
+.ncard{background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--navy);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.ncard .nm{font-size:18px}
+.book{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;scrollbar-width:none}
+.book::-webkit-scrollbar{display:none}
+.page{flex:none;width:100%;scroll-snap-align:center;border-radius:16px;padding:22px 18px;min-height:330px;display:flex;flex-direction:column;gap:10px;color:#fff;position:relative;background:var(--navy2)}
+.page.full{background:var(--navy)}
+.page.cover{background:linear-gradient(170deg,#0b3a5c,#15507c);border:6px double #c9d8e6;justify-content:center;text-align:center}
+.page .size{position:absolute;top:14px;right:14px;font-size:11px;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:2px 8px}
+.page .pn{font-size:27px;line-height:1.25;margin-top:18px}
+.page .copy{font-size:16.5px;line-height:1.6}
+.page .pb{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.bookctl{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.noti{display:grid;grid-template-columns:8px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.noti:last-child{border-bottom:0}
+.noti .dot{width:8px;height:8px;border-radius:50%;margin-top:8px}
+.noti.unread .dot{background:#d9443a}
+.switch{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.switch:last-child{border-bottom:0}
+.switch input{width:20px;height:20px}
+.toast{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;max-width:90%;z-index:40;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.modal{position:absolute;inset:0;background:rgba(11,30,48,.55);display:flex;align-items:flex-end;z-index:30}
+.sheet{background:#fff;width:100%;max-height:90%;overflow-y:auto;border-radius:18px 18px 0 0;padding:16px;display:flex;flex-direction:column;gap:12px}
+.sheet textarea.code{width:100%;min-height:200px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:8px}
 .empty{text-align:center;color:var(--muted);padding:24px 8px;font-size:14px}
 .notice{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}
 .notice:last-child{border-bottom:0}
 .notice .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.tag{font-size:11.5px;font-weight:700;color:var(--tangerine)}
+button.notice{background:none;border-left:0;border-right:0;border-top:0;text-align:left;width:100%;padding-left:0;padding-right:0}
+.tag{font-size:12px;color:var(--navy);background:var(--navy-soft);border-radius:6px;padding:1px 7px;align-self:flex-start}
+.fid{font-size:11px;color:var(--muted);letter-spacing:.5px}
 @media (prefers-reduced-motion:no-preference){.toast{animation:up .2s ease-out}@keyframes up{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}}
 </style>
 </head>
 <body>
 <div class="app" id="app">
-  <div class="demo"><span><b>시연용 시제품</b> · 업체는 모두 가상 예시</span><span>1단계 MVP</span></div>
+  <div class="demo"><span>시연용 시제품 · 업체·인물·금액은 모두 가상 예시</span><button class="modebtn" id="mode">운영진 화면</button></div>
   <header class="top" id="top"></header>
   <main id="main"></main>
   <nav class="tabs" id="tabs"></nav>
 </div>
 <script>
-// 게시 후 실제 주소로 교체 → 현판 QR을 찍으면 이 페이지의 업체 화면이 열린다
-const ARTIFACT_URL = ""; // 비워두면 올린 주소를 자동으로 사용
-const TODAY = new Date(2026, 10, 28);
+/* =========================================================
+   남녕경제인협의회 웹앱 v3 — 기획안 기능 명세 F01~F20
+   화면 구성: 홈 · 01 경제인네트워크 · 02 남녕인의집 · 03 위원회 활동현황 · 04 동문회관건립
+   데이터는 이 기기에만 저장(localStorage). 정식 버전은 서버 DB로 바꾼다.
+   ========================================================= */
+const ARTIFACT_URL = ""; // 비워두면 올린 주소를 자동으로 사용(현판 QR 주소)
+const VER = "nn_demo_v3";
+const TODAY = new Date(2026, 10, 30);
 const CENTER = {lat:33.4996, lng:126.5312, name:"제주시청"};
-
-const CATS = [
-  {id:"food", name:"외식", color:"#c8601a"},
-  {id:"tour", name:"관광·숙박", color:"#2c7a7b"},
-  {id:"build", name:"건설·부동산", color:"#6b5a3e"},
-  {id:"dist", name:"유통·제조", color:"#4f6b2c"},
-  {id:"pro", name:"전문직", color:"#1f3a5c"},
-  {id:"it", name:"IT·서비스", color:"#5b4a8a"}
-];
+const CATS = [{id:"food",name:"외식"},{id:"tour",name:"관광·숙박"},{id:"build",name:"건설·부동산"},{id:"dist",name:"유통·제조"},{id:"pro",name:"전문직"},{id:"it",name:"IT·서비스"}];
 const REGIONS = ["제주시","서귀포시","재경"];
-
-function B(id,name,cat,region,addr,lat,lng,cls,owner,showOwner,phone,hours,intro,benefit,cert,mileage,createdDaysAgo,plaque){
+const DIVS = ["외식·관광·숙박","건설·부동산","유통·제조","전문직","IT·서비스","홍보·플랫폼","후원·재정","후배 지원·멘토링"];
+const CLS = [["all","전체 기수"],["1-10","1~10회"],["11-20","11~20회"],["21-30","21~30회"],["31-99","31회 이상"]];
+const ROLES = {member:"일반 회원",owner:"업체 대표",staff:"운영진",admin:"관리자"};
+const PURPOSES = ["사업비","후원","광고","건립기금","장학"];
+const SECTIONS = [
+  {id:"net",no:"01",name:"경제인네트워크",tab:"네트워크",desc:"동문현황 · 기업검색 · 협업",tag:"인적 네트워크",subs:[["stat","동문현황"],["search","기업검색"],["collab","협업"],["cards","명함첩"]]},
+  {id:"house",no:"02",name:"남녕인의집",tab:"남녕인의집",desc:"업체홍보 · 마일리지 · 후원",tag:"경제 활성화",subs:[["promo","업체홍보"],["book","광고책자"],["mile","마일리지"],["spon","후원"]]},
+  {id:"act",no:"03",name:"위원회 활동현황",tab:"활동현황",desc:"회의 · 사업 · 공지",tag:"조직 운영",subs:[["meet","회의"],["biz","사업"],["notice","공지"],["mentor","멘토링"]]},
+  {id:"hall",no:"04",name:"동문회관건립",tab:"회관건립",desc:"건립 추진 · 기금 · 후원",tag:"미래 비전",subs:[["plan","건립추진"],["fund","기금현황"],["give","약정"],["ledger","재정공개"]]}
+];
+const secOf=id=>SECTIONS.find(x=>x.id===id);
+const day = n => new Date(TODAY.getTime() - n*864e5);
+function cert(no, ago){const i=day(ago),e=new Date(i);e.setFullYear(e.getFullYear()+1);return {no,issued:i,expires:e};}
+function B(id,name,cat,region,addr,lat,lng,cls,owner,showOwner,phone,hours,intro,benefit,c,mileage,ago,plaque,ad){
   return {id,name,cat,region,addr,lat,lng,cls,owner,showOwner,showClass:true,phone,showPhone:true,hours,intro,benefit,
-    status:"approved",cert,mileage,created:new Date(TODAY.getTime()-createdDaysAgo*864e5),plaque:plaque||false};
+    status:"approved",cert:c,mileage,created:day(ago),plaque:!!plaque,ad:ad||{on:false,size:"반면",copy:""}};
 }
-function C(no,daysAgo){const i=new Date(TODAY.getTime()-daysAgo*864e5);const e=new Date(i);e.setFullYear(e.getFullYear()+1);return {no,issued:i,expires:e};}
-
-const S = {
+function M(id,name,cls,role,div,bizId,title,mentor,showPhone,verified,ago){
+  return {id,name,cls,role,division:div,bizId,title,mentor,phone:"010-0000-"+id.slice(1).padStart(4,"0"),showPhone:!!showPhone,
+    verified:verified!==false,consents:{privacy:true,profile:true,push:true},requested:day(ago||60)};
+}
+function seed(){
+  const S={
   businesses:[
-    B("b001","(예시) 한라뜰 흑돼지","food","제주시","제주시 연동 ○○로 12",33.489,126.489,23,"김도윤",true,"064-000-0101","11:30~22:00 · 월 휴무","3대째 이어온 흑돼지 근고기 전문점. 단체석 40석.","동문 확인 시 음료 1병 제공",C("NN-2027-001",40),true,40,true),
-    B("b002","(예시) 서귀포 바당횟집","food","서귀포시","서귀포시 서귀동 ○○길 7",33.247,126.562,15,"이정민",true,"064-000-0102","12:00~21:30","당일 경매 활어와 자리물회.","식사 5% 할인",C("NN-2027-002",38),false,38,true),
-    B("b003","(예시) 오름스테이","tour","제주시","제주시 구좌읍 ○○리 300",33.52,126.83,31,"박서연",false,"064-000-0103","체크인 15:00","오름 뷰 독채 3동.","연박 시 10% 할인",C("NN-2027-003",35),false,35,false),
-    B("b004","(예시) 돌담건축사사무소","build","제주시","제주시 이도2동 ○○로 45",33.50,126.53,12,"정우진",true,"064-000-0104","평일 09:00~18:00","단독주택·근린생활시설 설계, 인허가 대행.","설계 상담 1회 무료",C("NN-2027-004",33),true,33,false),
+    B("b001","(예시) 한라뜰 흑돼지","food","제주시","제주시 연동 ○○로 12",33.489,126.489,23,"김도윤",true,"064-000-0101","11:30~22:00 · 월 휴무","3대째 이어온 흑돼지 근고기 전문점. 단체석 40석.","동문 확인 시 음료 1병 제공",cert("NN-2027-001",40),true,40,true,{on:true,size:"전면",copy:"동문 모임은 한라뜰에서. 40석 단체석 완비."}),
+    B("b002","(예시) 서귀포 바당횟집","food","서귀포시","서귀포시 서귀동 ○○길 7",33.247,126.562,15,"이정민",true,"064-000-0102","12:00~21:30","당일 경매 활어와 자리물회.","식사 5% 할인",cert("NN-2027-002",38),false,38,true,{on:true,size:"반면",copy:"서귀포 바다를 한 상에."}),
+    B("b003","(예시) 오름스테이","tour","제주시","제주시 구좌읍 ○○리 300",33.52,126.83,31,"박서연",false,"064-000-0103","체크인 15:00","오름 뷰 독채 3동.","연박 시 10% 할인",cert("NN-2027-003",35),false,35,false),
+    B("b004","(예시) 돌담건축사사무소","build","제주시","제주시 이도2동 ○○로 45",33.50,126.53,12,"정우진",true,"064-000-0104","평일 09:00~18:00","단독주택·근린생활시설 설계, 인허가 대행.","설계 상담 1회 무료",cert("NN-2027-004",33),true,33,false,{on:true,size:"반면",copy:"제주의 돌담처럼 단단한 설계."}),
     B("b005","(예시) 노형공인중개사사무소","build","제주시","제주시 노형동 ○○로 88",33.485,126.475,18,"한지훈",true,"064-000-0105","09:00~19:00","노형·연동 상가·주택 중개.","계약 전 무료 시세 상담",null,false,12,false),
-    B("b006","(예시) 감귤빛농산","dist","서귀포시","서귀포시 남원읍 ○○로 210",33.28,126.72,9,"오세훈",true,"064-000-0106","08:00~18:00","노지·하우스 감귤 산지 직송.","동문 택배 주문 5% 할인",C("NN-2027-005",30),true,30,true),
-    B("b007","(예시) 한결세무회계","pro","제주시","제주시 노형동 ○○로 23",33.484,126.48,20,"윤가은",true,"064-000-0107","평일 09:00~18:00","개인사업자 기장, 종합소득세 신고.","신규 기장 1개월 무료",C("NN-2027-006",28),true,28,false),
-    B("b008","(예시) 바른법률사무소","pro","제주시","제주시 이도2동 ○○로 5",33.499,126.531,14,"강민수",true,"064-000-0108","평일 09:00~18:00","민사·부동산·가사 사건.","첫 법률 상담 30분 무료",C("NN-2027-007",25),false,25,false),
-    B("b009","(예시) 한빛치과의원","pro","제주시","제주시 아라동 ○○로 101",33.47,126.545,22,"조하늘",false,"064-000-0109","09:30~18:30 · 토 오전","일반 진료·임플란트.","동문 가족 구강검진 상담",C("NN-2027-008",22),false,22,false),
-    B("b010","(예시) 탐라커피로스터스","food","제주시","제주시 애월읍 ○○로 55",33.46,126.33,35,"신예린",true,"064-000-0110","10:00~20:00","애월 해안도로 로스터리 카페.","아메리카노 사이즈 업",C("NN-2027-009",18),true,18,true),
-    B("b011","(예시) 섬마을IT솔루션","it","제주시","제주시 일도1동 ○○로 30",33.512,126.53,27,"문태호",true,"064-000-0111","평일 09:00~18:00","소상공인 홈페이지·예약 시스템 구축.","홈페이지 제작 견적 10% 할인",C("NN-2027-010",15),false,15,false),
+    B("b006","(예시) 감귤빛농산","dist","서귀포시","서귀포시 남원읍 ○○로 210",33.28,126.72,9,"오세훈",true,"064-000-0106","08:00~18:00","노지·하우스 감귤 산지 직송.","동문 택배 주문 5% 할인",cert("NN-2027-005",30),true,30,true,{on:true,size:"전면",copy:"남원 햇살 머금은 감귤, 산지에서 바로."}),
+    B("b007","(예시) 한결세무회계","pro","제주시","제주시 노형동 ○○로 23",33.484,126.48,20,"윤가은",true,"064-000-0107","평일 09:00~18:00","개인사업자 기장, 종합소득세 신고.","신규 기장 1개월 무료",cert("NN-2027-006",28),true,28,false,{on:true,size:"반면",copy:"사장님 세금 걱정, 동문 세무사에게."}),
+    B("b008","(예시) 바른법률사무소","pro","제주시","제주시 이도2동 ○○로 5",33.499,126.531,14,"강민수",true,"064-000-0108","평일 09:00~18:00","민사·부동산·가사 사건.","첫 법률 상담 30분 무료",cert("NN-2027-007",25),false,25,false),
+    B("b009","(예시) 한빛치과의원","pro","제주시","제주시 아라동 ○○로 101",33.47,126.545,22,"조하늘",false,"064-000-0109","09:30~18:30 · 토 오전","일반 진료·임플란트.","동문 가족 구강검진 상담",cert("NN-2027-008",22),false,22,false),
+    B("b010","(예시) 탐라커피로스터스","food","제주시","제주시 애월읍 ○○로 55",33.46,126.33,35,"신예린",true,"064-000-0110","10:00~20:00","애월 해안도로 로스터리 카페.","아메리카노 사이즈 업",cert("NN-2027-009",18),true,18,true,{on:true,size:"반면",copy:"애월 바다 앞, 동문이 볶은 커피."}),
+    B("b011","(예시) 섬마을IT솔루션","it","제주시","제주시 일도1동 ○○로 30",33.512,126.53,27,"문태호",true,"064-000-0111","평일 09:00~18:00","소상공인 홈페이지·예약 시스템 구축.","홈페이지 제작 견적 10% 할인",cert("NN-2027-010",15),false,15,false),
     B("b012","(예시) 성산해녀밥상","food","서귀포시","서귀포시 성산읍 ○○로 14",33.46,126.93,11,"고순자",true,"064-000-0112","08:00~16:00","해녀가 직접 잡은 성게·전복 밥상.","공깃밥 무료",null,false,9,false),
-    B("b013","(예시) 중문렌터카","tour","서귀포시","서귀포시 중문동 ○○로 77",33.25,126.41,25,"양준혁",true,"064-000-0113","07:00~22:00","공항 픽업 렌터카.","대여료 10% 할인",C("NN-2027-011",7),false,7,false),
-    B("b014","(예시) 모슬포수산","dist","서귀포시","서귀포시 대정읍 ○○로 3",33.215,126.25,8,"김영길",true,"064-000-0114","06:00~18:00","방어·고등어 산지 직송.","전국 택배비 지원",C("NN-2027-012",5),false,5,false),
-    B("b015","(예시) 강남 제주밥상","food","재경","서울 강남구 ○○로 140",37.50,127.03,19,"허다은",true,"02-000-0115","11:00~22:00","서울에서 만나는 제주 향토음식.","동문 모임 예약 시 음료 제공",C("NN-2027-013",4),false,4,false),
-    B("b016","(예시) 여의도 한결법무","pro","재경","서울 영등포구 ○○로 25",37.52,126.92,16,"임성현",false,"02-000-0116","평일 09:00~18:00","법인 등기·기업 법무.","재경 동문기업 등기 상담 무료",C("NN-2027-014",2),false,2,false)
+    B("b013","(예시) 중문렌터카","tour","서귀포시","서귀포시 중문동 ○○로 77",33.25,126.41,25,"양준혁",true,"064-000-0113","07:00~22:00","공항 픽업 렌터카.","대여료 10% 할인",cert("NN-2027-011",7),false,7,false),
+    B("b014","(예시) 모슬포수산","dist","서귀포시","서귀포시 대정읍 ○○로 3",33.215,126.25,8,"김영길",true,"064-000-0114","06:00~18:00","방어·고등어 산지 직송.","전국 택배비 지원",cert("NN-2027-012",5),false,5,false),
+    B("b015","(예시) 강남 제주밥상","food","재경","서울 강남구 ○○로 140",37.50,127.03,19,"허다은",true,"02-000-0115","11:00~22:00","서울에서 만나는 제주 향토음식.","동문 모임 예약 시 음료 제공",cert("NN-2027-013",4),false,4,false),
+    B("b016","(예시) 여의도 한결법무","pro","재경","서울 영등포구 ○○로 25",37.52,126.92,16,"임성현",false,"02-000-0116","평일 09:00~18:00","법인 등기·기업 법무.","재경 동문기업 등기 상담 무료",cert("NN-2027-014",2),false,2,false)
   ],
   pending:[
-    {id:"p001",name:"(예시) 한림카페 바람",cat:"food",region:"제주시",addr:"제주시 한림읍 ○○로 9",lat:33.41,lng:126.27,cls:29,owner:"송하린",showOwner:true,showClass:true,phone:"064-000-0117",showPhone:true,hours:"10:00~19:00",intro:"한림항 앞 작은 카페.",benefit:"디저트 1개 서비스",submitted:new Date(2026,10,26),checks:{alumni:false,info:false},mine:false},
-    {id:"p002",name:"(예시) 이도동 꽃집 소담",cat:"dist",region:"제주시",addr:"제주시 이도1동 ○○로 18",lat:33.507,lng:126.535,cls:33,owner:"백지아",showOwner:false,showClass:true,phone:"064-000-0118",showPhone:true,hours:"09:00~20:00",intro:"경조사 화환·꽃다발.",benefit:"동문 경조 화환 10% 할인",submitted:new Date(2026,10,27),checks:{alumni:true,info:false},mine:false}
+    {id:"p001",name:"(예시) 한림카페 바람",cat:"food",region:"제주시",addr:"제주시 한림읍 ○○로 9",lat:33.41,lng:126.27,cls:29,owner:"송하린",showOwner:true,showClass:true,phone:"064-000-0117",showPhone:true,hours:"10:00~19:00",intro:"한림항 앞 작은 카페.",benefit:"디저트 1개 서비스",submitted:day(2),checks:{alumni:false,info:false}},
+    {id:"p002",name:"(예시) 이도동 꽃집 소담",cat:"dist",region:"제주시",addr:"제주시 이도1동 ○○로 18",lat:33.507,lng:126.535,cls:33,owner:"백지아",showOwner:false,showClass:true,phone:"064-000-0118",showPhone:true,hours:"09:00~20:00",intro:"경조사 화환·꽃다발.",benefit:"동문 경조 화환 10% 할인",submitted:day(1),checks:{alumni:true,info:false}}
   ],
+  members:[
+    M("m001","김도윤",23,"owner","외식·관광·숙박","b001","대표","외식 창업",true),
+    M("m002","이정민",15,"owner","외식·관광·숙박","b002","대표","수산 유통",false),
+    M("m003","정우진",12,"owner","건설·부동산","b004","대표 건축사","건축·인테리어",true),
+    M("m004","윤가은",20,"owner","전문직","b007","대표 세무사","세무·회계",true),
+    M("m005","강민수",14,"owner","전문직","b008","변호사","법률",false),
+    M("m006","문태호",27,"owner","IT·서비스","b011","대표","IT·창업",true),
+    M("m007","오세훈",9,"owner","유통·제조","b006","대표",null,true),
+    M("m008","신예린",35,"owner","외식·관광·숙박","b010","대표","카페 창업",false),
+    M("m009","고은비",30,"staff","홍보·플랫폼",null,"사무국 운영 담당",null,false),
+    M("m010","한상우",5,"admin","후원·재정",null,"관리자(시연)",null,false),
+    M("m011","박준서",41,"member","후배 지원·멘토링",null,"청년 동문",null,false,false,3),
+    M("m012","최유나",38,"member","IT·서비스",null,"회사원",null,false,false,1)
+  ],
+  mentoring:[
+    {id:"r001",kind:"재학생",name:"재학생 김○○ (2학년)",field:"IT·창업",msg:"개발자 진로와 대학 학과 선택이 궁금합니다.",mentor:null,status:"신청",at:day(2),guardian:true,mine:false},
+    {id:"r002",kind:"청년 동문",name:"이○○ (39회)",field:"외식 창업",msg:"첫 매장 상권 분석을 도와주세요.",mentor:"m001",status:"매칭",at:day(10),guardian:false,mine:false},
+    {id:"r003",kind:"청년 동문",name:"정○○ (37회)",field:"세무·회계",msg:"개인사업자 등록과 부가세 신고.",mentor:"m004",status:"완료",at:day(30),guardian:false,mine:false}
+  ],
+  posts:[
+    {id:"t001",type:"협업",title:"감귤 가공품 공동 판로를 함께 찾을 동문 기업",body:"택배·온라인몰 운영 경험 있는 동문과 공동 브랜드를 검토하고 싶습니다.",author:"m007",at:day(6),comments:[{by:"m006",text:"상세페이지·온라인몰 구축은 저희가 도와드릴 수 있습니다.",at:day(5)}]},
+    {id:"t002",type:"구인",title:"주말 홀 서빙 2명 — 남녕고 후배 우대",body:"토·일 17시~22시. 졸업 후배·동문 자녀 추천 환영합니다.",author:"m001",at:day(5),comments:[]},
+    {id:"t003",type:"견적",title:"사무실 인테리어 견적 요청 (30평)",body:"노형동 사무실 이전 예정입니다. 동문 인테리어·건축 업체 견적 부탁드립니다.",author:"m004",at:day(8),comments:[{by:"m003",text:"현장 실측 후 견적 드리겠습니다.",at:day(7)}]},
+    {id:"t004",type:"협업",title:"소상공인 예약 시스템 공동 도입",body:"외식 업체 5곳 이상 모이면 도입비를 크게 낮출 수 있습니다.",author:"m006",at:day(15),comments:[]}
+  ],
+  meetings:[
+    {no:"1차",date:"2026.10.31",state:"완료",title:"1차 회의 — 협의회 구성 방향",body:"협의회 구성 방향, 「남녕인의 집」 인증제, 동문회관 건립 기금 논의."},
+    {no:"2차",date:"2026.12 (예정)",state:"예정",title:"2차 회의 — 이사회 상정안 확정",body:"통합 사업기획안 최종 검토 후 총동문회 이사회에 상정합니다."},
+    {no:"총회",date:"2027 정기총회",state:"예정",title:"정기총회 보고·승인",body:"협의회 정식 출범과 인증 접수 시작을 보고합니다."}
+  ],
+  projects:[
+    {name:"「남녕인의 집」 인증제",stage:"시범운영 준비",pct:40},
+    {name:"동문 경제인 지도·앱",stage:"시제품 공개",pct:60},
+    {name:"직능단체장 간담회",stage:"2027 상반기",pct:15},
+    {name:"어울림마당 광고책자",stage:"참여 업체 모집",pct:25},
+    {name:"후배 멘토링",stage:"멘토 모집",pct:20}
+  ],
+  sponsors:["b001","b006","b010","b007"],
+  ledger:[
+    {id:"l001",date:day(28),type:"수입",purpose:"후원",amount:3000000,memo:"동문 정기후원 (12명)",evidence:"입금 내역",audited:true,published:true},
+    {id:"l002",date:day(24),type:"수입",purpose:"광고",amount:4500000,memo:"어울림마당 광고책자 광고료 (15개 업체)",evidence:"세금계산서",audited:true,published:true},
+    {id:"l003",date:day(18),type:"지출",purpose:"사업비",amount:850000,memo:"남녕인의 집 현판 제작 (14개)",evidence:"영수증",audited:true,published:true},
+    {id:"l004",date:day(15),type:"지출",purpose:"사업비",amount:300000,memo:"QR 스티커·인쇄물",evidence:"영수증",audited:true,published:true},
+    {id:"l005",date:day(12),type:"지출",purpose:"장학",amount:1000000,memo:"재학생 장학금 (2명)",evidence:"지급 확인서",audited:true,published:true},
+    {id:"l006",date:day(4),type:"수입",purpose:"건립기금",amount:2000000,memo:"회관 건립기금 약정 납입",evidence:"입금 내역",audited:false,published:false}
+  ],
+  pledges:[],
+  fund:{goal:3000000000,raised:412000000,people:186,decided:false,
+    byClass:[[12,62000000],[15,48000000],[9,41000000],[23,36000000],[20,30000000]],
+    donors:[{name:"(예시) 한라뜰 흑돼지",cls:23,amt:5000000},{name:"(예시) 동문 김○○",cls:12,amt:3000000},{name:"(예시) 감귤빛농산",cls:9,amt:2000000},{name:"(예시) 동문 이○○",cls:31,amt:1000000}]},
   notices:[
-    {tag:"공지",date:"2026.12",title:"남녕경제인특별위원회(가칭) 구성 안건, 총동문회 이사회 상정 예정",body:"1차 회의(10.31) 논의를 반영한 통합 사업기획안을 이사회에 상정합니다."},
-    {tag:"안내",date:"2027 정기총회 후",title:"「남녕인의 집」 인증 신청 접수 시작",body:"총회 승인 후 동문 업체 등록·인증 신청을 받습니다. 인증 업체에는 QR 현판을 드립니다."},
-    {tag:"행사",date:"2027 상반기",title:"제1회 동문 직능단체장 간담회",body:"단체별 현황과 애로사항을 나누고 공동사업을 찾습니다. 일정은 확정 후 안내합니다."},
-    {tag:"모집",date:"어울림마당",title:"어울림마당 광고책자 광고 참여 업체 모집",body:"광고 업체는 동문 경제인 지도와 앱에 함께 소개됩니다."}
+    {id:"n001",tag:"공지",date:"2026.12",title:"남녕경제인협의회 구성 안건, 총동문회 이사회 상정 예정",body:"1차 회의(10.31) 논의를 반영한 통합 사업기획안을 이사회에 상정합니다.",place:""},
+    {id:"n002",tag:"안내",date:"정기총회 후",title:"「남녕인의 집」 인증 신청 접수 시작",body:"총회 승인 후 동문 업체 등록·인증 신청을 받습니다. 인증 업체에는 QR 현판을 드립니다.",place:""},
+    {id:"n003",tag:"행사",date:"2027 상반기",title:"제1회 동문 직능단체장 간담회",body:"단체별 현황과 애로사항을 나누고 공동사업을 찾습니다.",place:"장소 추후 안내"},
+    {id:"n004",tag:"모집",date:"어울림마당",title:"어울림마당 광고책자 광고 참여 업체 모집",body:"광고 업체는 디지털 광고책자와 동문 지도에 함께 소개됩니다.",place:""}
   ],
-  logs:{},
-  tab:"home", admin:false, adminTab:"dash",
-  detail:null, fromQR:false,
-  q:"", cat:"all", region:"all", certOnly:false, sort:"dist", mapMode:false, mapSel:null,
-  favs:new Set(["b001","b010"]),
-  myBizId:"b001", myApps:[],
-  rejectId:null
-};
-// 시범운영 한 달치를 가정한 누적 기록
-const SEED = {b001:[86,21,9,12],b002:[54,8,6,9],b003:[41,5,3,7],b004:[29,11,4,2],b005:[17,0,2,1],b006:[63,14,8,5],b007:[38,9,6,1],b008:[33,4,5,2],b009:[27,3,4,3],b010:[71,19,3,11],b011:[22,6,2,1],b012:[19,0,2,4],b013:[25,2,3,4],b014:[16,1,2,1],b015:[12,1,1,1],b016:[8,0,1,0]};
-for(const k in SEED){const [v,q,c,r]=SEED[k];S.logs[k]={view:v,qr:q,call:c,route:r};}
-function log(id,ev){S.logs[id]=S.logs[id]||{view:0,qr:0,call:0,route:0};S.logs[id][ev]++;}
+  notis:[
+    {id:"x1",kind:"biz",title:"새 남녕인의 집: (예시) 여의도 한결법무",body:"재경 동문 업체가 인증을 받았습니다.",at:day(2),read:false,link:"b016"},
+    {id:"x2",kind:"event",title:"2차 회의 일정 안내 예정",body:"이사회 상정안 확정 회의, 날짜 확정 후 알려드립니다.",at:day(4),read:false,link:null},
+    {id:"x3",kind:"benefit",title:"동문 혜택 업데이트: (예시) 탐라커피로스터스",body:"아메리카노 사이즈 업",at:day(8),read:true,link:"b010"}
+  ],
+  pushPrefs:{biz:true,event:true,benefit:true}, browserPush:false,
+  logs:{}, favs:["b001","b010"], recent:[], me:null, myApps:[], myMileage:12300, seq:100
+  };
+  const SEED={b001:[86,21,9,12],b002:[54,8,6,9],b003:[41,5,3,7],b004:[29,11,4,2],b005:[17,0,2,1],b006:[63,14,8,5],b007:[38,9,6,1],b008:[33,4,5,2],b009:[27,3,4,3],b010:[71,19,3,11],b011:[22,6,2,1],b012:[19,0,2,4],b013:[25,2,3,4],b014:[16,1,2,1],b015:[12,1,1,1],b016:[8,0,1,0]};
+  for(const k in SEED){const [v,q,c,r]=SEED[k];S.logs[k]={view:v,qr:q,call:c,route:r};}
+  return S;
+}
 
+/* ---------- 저장 ---------- */
+function replacer(k,v){const raw=this[k];if(raw instanceof Date)return {__d:raw.toISOString()};return v;}
+function reviver(k,v){return v&&typeof v==="object"&&v.__d?new Date(v.__d):v;}
+function load(){try{const t=localStorage.getItem(VER);return t?JSON.parse(t,reviver):null;}catch(e){return null;}}
+function save(){try{localStorage.setItem(VER,JSON.stringify(S,replacer));}catch(e){}}
+let S = load() || seed();
+const U = {tab:"home",sub:{net:"stat",house:"promo",act:"meet",hall:"plan"},detail:null,fromQR:false,admin:false,adminTab:"dash",
+  seg:{approve:"biz",ops:"notice",board:"all"},q:"",cat:"all",region:"all",cls:"all",certOnly:false,milOnly:false,sort:"dist",mapMode:false,mapSel:null,
+  cardQ:"",cardDiv:"all",post:null,join:null};
+let installEvt=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;});
+
+/* ---------- 도우미 ---------- */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const catOf=id=>CATS.find(c=>c.id===id)||CATS[0];
 const fmt=d=>`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`;
-function km(b){if(b.region==="재경")return null;const R=6371,toR=x=>x*Math.PI/180;const dLa=toR(b.lat-CENTER.lat),dLn=toR(b.lng-CENTER.lng);const a=Math.sin(dLa/2)**2+Math.cos(toR(CENTER.lat))*Math.cos(toR(b.lat))*Math.sin(dLn/2)**2;return 2*R*Math.asin(Math.sqrt(a));}
+const wonF=n=>Number(n).toLocaleString("ko-KR")+"원";
+const won=n=>n>=1e8?`${(n/1e8).toFixed(n%1e8?(n%1e7?2:1):0)}억 원`:n>=1e4?`${Math.round(n/1e4).toLocaleString()}만 원`:`${n.toLocaleString()}원`;
+const bizOf=id=>S.businesses.find(b=>b.id===id);
+const mem=id=>S.members.find(m=>m.id===id);
+const me=()=>S.me?mem(S.me):null;
+const isMember=()=>!!(me()&&me().verified);
+const canPost=()=>isMember()&&["owner","staff","admin"].includes(me().role);
+const nid=p=>p+(++S.seq);
+function km(b){if(b.region==="재경")return null;const R=6371,r=x=>x*Math.PI/180;const a=Math.sin(r(b.lat-CENTER.lat)/2)**2+Math.cos(r(CENTER.lat))*Math.cos(r(b.lat))*Math.sin(r(b.lng-CENTER.lng)/2)**2;return 2*R*Math.asin(Math.sqrt(a));}
 const distTxt=b=>{const d=km(b);return d==null?"재경":d<1?`${Math.round(d*1000)}m`:`${d.toFixed(1)}km`;};
-function toast(msg){document.querySelectorAll(".toast").forEach(t=>t.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;$("#app").appendChild(t);setTimeout(()=>t.remove(),2600);}
-
+function log(id,ev){S.logs[id]=S.logs[id]||{view:0,qr:0,call:0,route:0};S.logs[id][ev]++;}
+function toast(msg){document.querySelectorAll(".toast").forEach(t=>t.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;$("#app").appendChild(t);setTimeout(()=>t.remove(),2800);}
+function notify(kind,title,body,link){
+  if(!S.pushPrefs[kind])return;
+  S.notis.unshift({id:nid("x"),kind,title,body,at:new Date(),read:false,link:link||null});
+  if(S.browserPush&&"Notification" in window&&Notification.permission==="granted"){try{new Notification(title,{body,icon:"img/icon-192.png"});}catch(e){}}
+}
+function download(name,blob){try{const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);return true;}catch(e){return false;}}
+function modal(inner,onMount){const m=document.createElement("div");m.className="modal";m.innerHTML=`<div class="sheet" role="dialog" aria-modal="true">${inner}</div>`;$("#app").appendChild(m);m.onclick=e=>{if(e.target===m)m.remove();};if(onMount)onMount(m,()=>m.remove());const f=m.querySelector("button,input,select,textarea");if(f)f.focus();return m;}
 const ICON={
   home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
-  find:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  net:'<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8 8.5l2.8 6.4M16 8.5l-2.8 6.4M8.5 7h7"/>',
   house:'<path d="M4 21V9l8-5 8 5v12"/><rect x="9" y="13" width="6" height="8"/><path d="M9 9h6"/>',
-  news:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>',
+  act:'<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M8 14h3M8 17h6"/>',
+  hall:'<path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-5h6v5M9 12h.01M15 12h.01"/>',
   me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
+  bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
   dash:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   check:'<path d="M5 12l5 5 9-10"/>',
   qr:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/>',
+  ops:'<path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="15" r="3"/>',
   data:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>'
 };
 const svg=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
+const seg=(key,items)=>`<div class="seg" role="group">${items.map(([k,l])=>`<button type="button" data-seg="${key}:${k}" class="${U.seg[key]===k?"on":""}">${l}</button>`).join("")}</div>`;
+const back=(attr="data-back",label="← 뒤로")=>`<button class="back" ${attr}>${label}</button>`;
+function lock(what){return `<div class="lock"><h3>동문 인증 회원 전용</h3><p class="muted">${esc(what)}은(는) 동문 인증을 마친 회원만 볼 수 있습니다.</p>
+  <div class="grid2" style="width:100%"><button class="btn dark" data-go-join>동문 인증하기</button><button class="btn" data-quick>시연용 빠른 로그인</button></div></div>`;}
 
 /* ---------- 공통 조각 ---------- */
 function bizRow(b){
-  const c=catOf(b.cat);
-  return `<button class="biz" data-open="${b.id}">
-    <span class="ic" style="background:${c.color}">${esc(b.name.replace("(예시) ","").charAt(0))}</span>
-    <span><span class="nm">${esc(b.name)}</span>
-      <span class="meta" style="display:block">${c.name} · ${esc(b.region)}${b.showClass?` · ${b.cls}회`:""}</span>
-      <span class="pills">${b.cert?'<span class="pill cert">남녕인의 집 인증</span>':'<span class="pill reg">등록 업체</span>'}${b.mileage?'<span class="pill mil">마일리지 가맹</span>':""}</span>
-    </span>
-    <span class="dist">${distTxt(b)}</span></button>`;
+  return `<button class="biz" data-open="${b.id}"><span class="ic">${esc(b.name.replace("(예시) ","").charAt(0))}</span>
+    <span><span class="nm">${esc(b.name)}</span><span class="meta">${catOf(b.cat).name} · ${esc(b.region)}${b.showClass?` · ${b.cls}회`:""}</span>
+      <span class="pills">${b.cert?'<span class="pill cert">남녕인의 집 인증</span>':'<span class="pill reg">등록 업체</span>'}${b.mileage?'<span class="pill mil">마일리지 가맹</span>':""}${S.favs.includes(b.id)?'<span class="pill wait">저장</span>':""}</span>
+    </span><span class="dist">${distTxt(b)}</span></button>`;
 }
 function filtered(){
   let r=S.businesses.filter(b=>b.status==="approved");
-  if(S.q){const q=S.q.toLowerCase();r=r.filter(b=>(b.name+b.intro+catOf(b.cat).name+b.addr+b.benefit).toLowerCase().includes(q));}
-  if(S.cat!=="all")r=r.filter(b=>b.cat===S.cat);
-  if(S.region!=="all")r=r.filter(b=>b.region===S.region);
-  if(S.certOnly)r=r.filter(b=>b.cert);
-  if(S.sort==="dist")r.sort((a,b)=>(km(a)??1e9)-(km(b)??1e9));
-  else if(S.sort==="new")r.sort((a,b)=>b.created-a.created);
+  if(U.q){const q=U.q.toLowerCase();r=r.filter(b=>(b.name+b.intro+catOf(b.cat).name+b.addr+b.benefit+(b.showOwner?b.owner:"")).toLowerCase().includes(q));}
+  if(U.cat!=="all")r=r.filter(b=>b.cat===U.cat);
+  if(U.region!=="all")r=r.filter(b=>b.region===U.region);
+  if(U.cls!=="all"){const [a,z]=U.cls.split("-").map(Number);r=r.filter(b=>b.showClass&&b.cls>=a&&b.cls<=z);}
+  if(U.certOnly)r=r.filter(b=>b.cert);
+  if(U.milOnly)r=r.filter(b=>b.mileage);
+  if(U.sort==="dist")r.sort((a,b)=>(km(a)??1e9)-(km(b)??1e9));
+  else if(U.sort==="new")r.sort((a,b)=>b.created-a.created);
   else r.sort((a,b)=>a.cls-b.cls);
   return r;
 }
-
-/* ---------- 지도(시연용 약도) ---------- */
 const COAST=[[126.52,33.52],[126.60,33.53],[126.70,33.555],[126.80,33.56],[126.90,33.53],[126.945,33.47],[126.93,33.43],[126.86,33.33],[126.75,33.29],[126.62,33.25],[126.56,33.235],[126.45,33.23],[126.35,33.22],[126.27,33.195],[126.17,33.26],[126.155,33.33],[126.21,33.40],[126.30,33.455],[126.42,33.495]];
-const PX=(lng,lat)=>[((lng-126.1)/(127.0-126.1))*360+0, ((33.6-lat)/(33.6-33.15))*220];
+const PX=(lng,lat)=>[((lng-126.1)/0.9)*360,((33.6-lat)/0.45)*220];
 function mapSVG(list){
   const pts=COAST.map(([a,b])=>PX(a,b).map(v=>v.toFixed(1)).join(",")).join(" ");
-  const [hx,hy]=PX(126.533,33.362);const [cx,cy]=PX(CENTER.lng,CENTER.lat);
-  const pins=list.filter(b=>b.region!=="재경").map(b=>{const [x,y]=PX(b.lng,b.lat);const sel=S.mapSel===b.id;
-    return `<g class="pin" data-pin="${b.id}" role="button" tabindex="0" aria-label="${esc(b.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sel?9:7}" fill="${b.cert?"#e2711d":"#5e6b78"}" stroke="#fff" stroke-width="2"/></g>`;}).join("");
-  return `<svg viewBox="0 0 360 220" role="img" aria-label="제주 동문 업체 약도">
-    <polygon points="${pts}" fill="#eef1e6" stroke="#9fb3a2" stroke-width="1.5"/>
-    <polygon points="${hx},${hy-9} ${hx-8},${hy+5} ${hx+8},${hy+5}" fill="#b9c6b2"/>
-    <text x="${hx}" y="${hy+17}" font-size="9" text-anchor="middle" fill="#6d7d6c">한라산</text>
-    <circle cx="${cx}" cy="${cy}" r="4" fill="#1f3a5c"/><text x="${cx+6}" y="${cy-5}" font-size="9" fill="#1f3a5c">제주시청</text>
-    ${pins}</svg>`;
+  const [hx,hy]=PX(126.533,33.362),[cx,cy]=PX(CENTER.lng,CENTER.lat);
+  const pins=list.filter(b=>b.region!=="재경").map(b=>{const [x,y]=PX(b.lng,b.lat);const sel=U.mapSel===b.id;
+    return `<g class="pin" data-pin="${b.id}" role="button" tabindex="0" aria-label="${esc(b.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sel?9:7}" fill="${b.cert?"#0b3a5c":"#8a96a3"}" stroke="#fff" stroke-width="2"/></g>`;}).join("");
+  return `<svg viewBox="0 0 360 220" role="img" aria-label="제주 동문 업체 약도"><polygon points="${pts}" fill="#eef1e6" stroke="#9fb3a2" stroke-width="1.5"/>
+    <polygon points="${hx},${hy-9} ${hx-8},${hy+5} ${hx+8},${hy+5}" fill="#b9c6b2"/><text x="${hx}" y="${hy+17}" font-size="9" text-anchor="middle" fill="#6d7d6c">한라산</text>
+    <circle cx="${cx}" cy="${cy}" r="4" fill="#15507c"/><text x="${cx+6}" y="${cy-5}" font-size="9" fill="#15507c">제주시청</text>${pins}</svg>`;
 }
 
-/* ---------- 화면: 헤더/탭 ---------- */
+/* ---------- 헤더·탭 ---------- */
 function renderTop(){
-  const showSearch=!S.admin&&!S.detail&&(S.tab==="home"||S.tab==="find");
-  $("#top").innerHTML=`<div class="row"><div><p class="brand">${S.admin?"운영진 관리":"남녕인의 집"}</p>
-    <div class="sub">남녕고등학교 총동문회 · 남녕경제인특별위원회(가칭)</div></div>
-    <button class="modebtn ${S.admin?"on":""}" id="mode">${S.admin?"이용자 화면":"운영진 화면"}</button></div>
-    ${showSearch?`<form class="search" id="sf" role="search"><label for="q" class="muted" style="position:absolute;left:-9999px">업체 검색</label><input id="q" type="search" placeholder="상호, 업종, 혜택으로 찾기" value="${esc(S.q)}"><button class="modebtn on" type="submit">검색</button></form>`:""}`;
-  $("#mode").onclick=()=>{S.admin=!S.admin;S.detail=null;S.fromQR=false;render();};
-  const sf=$("#sf");if(sf)sf.onsubmit=e=>{e.preventDefault();S.q=$("#q").value.trim();S.tab="find";S.mapMode=false;render();};
+  $("#mode").textContent=U.admin?"이용자 화면":"운영진 화면";$("#mode").classList.toggle("on",U.admin);
+  const unread=S.notis.filter(n=>!n.read).length,m=me();
+  $("#top").innerHTML=`<div class="row"><div>
+      <div class="kicker">남녕고등학교 총동문회</div>
+      <h1 class="brand">${U.admin?"운영진 관리":"남녕경제인협의회"}</h1>
+      <div class="sub">${U.admin?"관리자(시연) 권한으로 보는 중":"NAMNYEONG ECONOMIC NETWORK"}</div></div>
+    ${U.admin?"":`<div style="display:flex;gap:2px"><button class="iconbtn" id="bell" aria-label="알림 ${unread}건">${svg("bell")}${unread?`<span class="cnt">${unread}</span>`:""}</button>
+      <button class="iconbtn" id="meb" aria-label="마이${m?` · ${esc(m.name)}`:""}">${svg("me")}${m?'<span class="dot"></span>':""}</button></div>`}</div>`;
+  const b=$("#bell");if(b)b.onclick=()=>go("noti");
+  const mb=$("#meb");if(mb)mb.onclick=()=>go("me");
 }
+function go(tab,sub){U.detail=null;U.post=null;U.join=null;U.fromQR=false;U.tab=tab;if(sub&&U.sub[tab]!==undefined)U.sub[tab]=sub;render();$("#main").scrollTop=0;}
 function renderTabs(){
   const nav=$("#tabs");
-  if(S.fromQR){nav.style.display="none";return;}nav.style.display="";
-  const items=S.admin?[["dash","대시보드","dash"],["approve","신청 승인","check"],["cert","인증·QR","qr"],["data","성과·데이터","data"]]
-    :[["home","홈","home"],["find","업체 찾기","find"],["house","남녕인의 집","house"],["news","소식","news"],["me","마이","me"]];
-  const cur=S.admin?S.adminTab:S.tab;
-  nav.className="tabs"+(S.admin?" admin":"");
-  nav.innerHTML=items.map(([k,l,i])=>`<button data-tab="${k}" class="${cur===k&&!S.detail?"on":""}" ${cur===k?'aria-current="page"':""}>${svg(i)}<span>${l}</span></button>`).join("");
-  nav.querySelectorAll("button").forEach(b=>b.onclick=()=>{S.detail=null;if(S.admin)S.adminTab=b.dataset.tab;else S.tab=b.dataset.tab;render();$("#main").scrollTop=0;});
+  if(U.fromQR){nav.style.display="none";return;}nav.style.display="";
+  const items=U.admin?[["dash","대시보드","dash"],["approve","승인","check"],["cert","인증·QR","qr"],["ops","운영","ops"],["data","데이터","data"]]
+    :[["home","홈","home"],...SECTIONS.map(x=>[x.id,x.tab,x.id])];
+  const cur=U.admin?U.adminTab:U.tab;
+  nav.innerHTML=items.map(([k,l,i])=>`<button data-tab="${k}" class="${cur===k?"on":""}" ${cur===k?'aria-current="page"':""}>${svg(i)}<span>${l}</span></button>`).join("");
+  nav.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(U.admin){U.adminTab=b.dataset.tab;U.detail=null;render();$("#main").scrollTop=0;}else go(b.dataset.tab);});
 }
 
-/* ---------- 이용자 화면 ---------- */
+/* =========================================================
+   이용자 화면
+   ========================================================= */
 function vHome(){
-  const all=S.businesses.filter(b=>b.status==="approved");
-  const near=all.filter(b=>b.cert&&b.region!=="재경").sort((a,b)=>km(a)-km(b)).slice(0,6);
-  const recent=all.filter(b=>b.cert).sort((a,b)=>b.cert.issued-a.cert.issued).slice(0,3);
+  const lastCert=S.businesses.filter(b=>b.cert).sort((a,b)=>b.cert.issued-a.cert.issued)[0];
+  const news=[
+    ["회의 일정",S.meetings.find(x=>x.state!=="완료")?.title||S.meetings[0].title,S.meetings.find(x=>x.state!=="완료")?.date||"","act:meet"],
+    ["신규 회원",`동문 인증 신청 ${S.members.filter(m=>!m.verified).length}명 · 업체 등록 신청 ${S.pending.length}곳`,fmt(TODAY).slice(0,7),"net:stat"],
+    ["업체 소식",lastCert?`${lastCert.name} 「남녕인의 집」 인증`:"인증 업체 소식",lastCert?fmt(lastCert.cert.issued):"","house:promo"],
+    ["건립기금 소식",`동문회관 건립기금 ${won(S.fund.raised)} 모금 (${S.fund.people}명 참여)`,"가상 수치","hall:fund"]
+  ];
+  const seen=S.recent.map(bizOf).filter(Boolean).slice(0,6);
   return `
-  <button class="banner" data-tab-go="news"><span class="k">${S.notices[0].tag} · ${S.notices[0].date}</span><strong>${esc(S.notices[0].title)}</strong></button>
-  <section><div class="sechead"><h2>내 주변 남녕인의 집</h2><span class="muted">기준: ${CENTER.name}</span></div>
-    <div class="hscroll" style="margin-top:10px">${near.map(b=>`<button class="mini" data-open="${b.id}"><span class="pill cert">인증</span> <span class="muted">${distTxt(b)}</span><div class="nm">${esc(b.name)}</div><div class="muted">${catOf(b.cat).name} · ${esc(b.benefit)}</div></button>`).join("")}</div></section>
-  <section><h2>업종 바로가기</h2>
-    <div class="chips" style="margin-top:10px">${CATS.map(c=>`<button class="chip" data-cat-go="${c.id}">${c.name} ${all.filter(b=>b.cat===c.id).length}</button>`).join("")}</div></section>
-  <section><div class="sechead"><h2>새로 인증된 업체</h2><button class="link" data-tab-go="house">전체 보기</button></div>
-    <div class="list" style="margin-top:10px">${recent.map(bizRow).join("")}</div></section>
-  <section class="card"><h3>동문 업체를 운영하시나요?</h3><p class="muted" style="margin:4px 0 10px">등록하면 동문 지도에 올라가고, 인증되면 QR 현판을 받습니다.</p><button class="btn pri" style="width:100%" data-go-reg>업체 등록 신청</button></section>`;
+  <section class="hero"><p class="t">남녕인의 힘으로<br>함께 만드는 미래</p><div class="s">사람과 기업, 공동체를 잇는 남녕 경제 네트워크</div></section>
+  <section><h2>주요 콘텐츠</h2>
+    <div class="cats" style="margin-top:10px">${SECTIONS.map(x=>`<button class="cat" data-tab-go="${x.id}">
+      <img src="img/${x.id}.jpg" alt="" loading="lazy" width="392" height="220">
+      <span class="nm"><em>${x.no}</em> ${x.name}</span><span class="d">${x.desc}</span><span class="tg">${x.tag}</span></button>`).join("")}</div></section>
+  <section class="newsbox"><h2>위원회 주요 소식</h2><p class="muted" style="margin:2px 0 4px">회의 일정 · 신규 회원 · 업체 소식 · 건립기금 소식</p>
+    ${news.map(([t,ti,d,g])=>`<button class="notice" data-go="${g}"><span class="tag">${t}</span><strong>${esc(ti)}</strong><span class="d">${esc(d)}</span></button>`).join("")}</section>
+  ${seen.length?`<section><h2>최근 본 업체</h2><div class="hscroll" style="margin-top:10px">${seen.map(b=>`<button class="card mini" data-open="${b.id}"><span class="muted">${catOf(b.cat).name}</span><div class="nm">${esc(b.name)}</div></button>`).join("")}</div></section>`:""}
+  <section class="card stack"><h3>동문 업체를 운영하시나요?</h3><p class="muted">등록하면 동문 지도에 올라가고, 인증되면 「남녕인의 집」 QR 현판을 받습니다.</p><button class="btn pri" data-go-reg>업체 등록 신청</button></section>`;
+}
+function secWrap(id,body){
+  const x=secOf(id),cur=U.sub[id];
+  return `<div class="pagehead"><span class="no">${x.no}</span><div><div class="t">${x.name}</div><div class="s">${x.tag} · ${x.desc}</div></div></div>
+  <div class="subtabs" role="tablist">${x.subs.map(([k,l])=>`<button role="tab" aria-selected="${cur===k}" class="${cur===k?"on":""}" data-sub="${id}:${k}">${l}</button>`).join("")}</div>${body}`;
+}
+
+/* 01 경제인네트워크 — F01·F02·F18·F19 */
+function vNet(){
+  const sub=U.sub.net;let body;
+  const all=S.businesses.filter(b=>b.status==="approved");
+  if(sub==="stat"){
+    const owners=new Set(all.map(b=>b.owner+b.cls)).size;
+    const bands=[["1~10회",1,10],["11~20회",11,20],["21~30회",21,30],["31회~",31,99]];
+    const mx=Math.max(...CATS.map(c=>all.filter(b=>b.cat===c.id).length));
+    body=`<div class="grid3"><div class="tile"><div class="n">${owners}</div><div class="l">참여 경제인</div></div><div class="tile"><div class="n">${all.length}</div><div class="l">등록 업체</div></div><div class="tile"><div class="n">${all.filter(b=>b.cert).length}</div><div class="l">인증 업체</div></div></div>
+    <section class="card gate"><h3>업종별 동문 기업</h3>
+      ${CATS.map(c=>{const n=all.filter(b=>b.cat===c.id).length;return `<button data-cat-go="${c.id}" style="background:none;border:0;padding:0;text-align:left"><div class="row"><span>${c.name}</span><span>${n}곳</span></div><div class="bar"><i style="width:${n/mx*100}%"></i></div></button>`;}).join("")}</section>
+    <section class="card"><h3>지역·기수 분포</h3><table class="t" style="margin-top:6px"><tbody>
+      ${REGIONS.map(r=>`<tr><td>${r}</td><td class="n">${all.filter(b=>b.region===r).length}곳</td></tr>`).join("")}
+      ${bands.map(([l,a,z])=>`<tr><td>${l}</td><td class="n">${all.filter(b=>b.cls>=a&&b.cls<=z).length}명</td></tr>`).join("")}</tbody></table>
+      <p class="muted" style="margin-top:8px">본인이 공개를 선택한 정보만 집계합니다.</p></section>
+    <section class="card stack"><h3>동문 경제인으로 참여하기</h3><p class="muted">업체를 등록하면 동문 지도에 올라가고 협업 제안을 받을 수 있습니다.</p><button class="btn pri" data-go-reg>업체 등록 신청</button></section>`;
+  }else if(sub==="search"){
+    body=`<form class="search" id="sf" role="search"><label for="q" class="sr">업체 검색</label><input id="q" type="search" placeholder="상호, 업종, 혜택, 대표자로 찾기" value="${esc(U.q)}"><button class="btn dark" type="submit" style="padding:8px 14px">검색</button></form>`+vFind();
+  }else if(sub==="collab"){
+    body=!isMember()?lock("협업 게시판"):(U.post?vPost():vBoard());
+  }else{
+    body=!isMember()?lock("동문 경제인 명함첩"):vCards();
+  }
+  return secWrap("net",body);
 }
 function vFind(){
   const list=filtered();
   return `
-  <div class="chips">${[["all","전체"],...CATS.map(c=>[c.id,c.name])].map(([k,l])=>`<button class="chip ${S.cat===k?"on":""}" data-cat="${k}">${l}</button>`).join("")}</div>
+  <div class="chips">${[["all","전체"],...CATS.map(c=>[c.id,c.name])].map(([k,l])=>`<button class="chip ${U.cat===k?"on":""}" data-cat="${k}">${l}</button>`).join("")}</div>
   <div class="toolbar">
-    <div class="seg" role="group" aria-label="보기 방식"><button class="${!S.mapMode?"on":""}" data-map="0">목록</button><button class="${S.mapMode?"on":""}" data-map="1">지도</button></div>
-    <label for="rg" style="position:absolute;left:-9999px">지역</label><select class="f" id="rg"><option value="all">전체 지역</option>${REGIONS.map(r=>`<option ${S.region===r?"selected":""}>${r}</option>`).join("")}</select>
-    <label for="so" style="position:absolute;left:-9999px">정렬</label><select class="f" id="so"><option value="dist" ${S.sort==="dist"?"selected":""}>거리순</option><option value="new" ${S.sort==="new"?"selected":""}>최신순</option><option value="cls" ${S.sort==="cls"?"selected":""}>기수순</option></select>
-    <label class="check" style="font-size:13px"><input type="checkbox" id="co" ${S.certOnly?"checked":""}>인증만</label>
+    <div class="seg" role="group" aria-label="보기 방식"><button class="${!U.mapMode?"on":""}" data-map="0">목록</button><button class="${U.mapMode?"on":""}" data-map="1">지도</button></div>
+    <label for="rg" class="sr">지역</label><select class="f" id="rg"><option value="all">전체 지역</option>${REGIONS.map(r=>`<option ${U.region===r?"selected":""}>${r}</option>`).join("")}</select>
+    <label for="cl" class="sr">기수</label><select class="f" id="cl">${CLS.map(([k,l])=>`<option value="${k}" ${U.cls===k?"selected":""}>${l}</option>`).join("")}</select>
+    <label for="so" class="sr">정렬</label><select class="f" id="so"><option value="dist" ${U.sort==="dist"?"selected":""}>거리순</option><option value="new" ${U.sort==="new"?"selected":""}>최신순</option><option value="cls" ${U.sort==="cls"?"selected":""}>기수순</option></select>
   </div>
-  <div class="muted">${S.q?`“${esc(S.q)}” 검색 · `:""}${list.length}곳 ${S.q?'<button class="link" id="clr">검색 지우기</button>':""}</div>
-  ${S.mapMode?`<div class="mapwrap">${mapSVG(list)}<div class="mapnote">시연용 약도입니다. 실제 버전은 네이버 지도 API로 표시합니다. 주황 점은 인증 업체입니다.</div></div>
-    ${S.mapSel?`<div class="list">${bizRow(S.businesses.find(b=>b.id===S.mapSel))}</div>`:`<p class="muted">지도의 점을 누르면 업체가 보입니다.</p>`}
+  <div class="toolbar"><label class="check"><input type="checkbox" id="co" ${U.certOnly?"checked":""}>인증 업체만</label><label class="check"><input type="checkbox" id="mo" ${U.milOnly?"checked":""}>마일리지 가맹만</label></div>
+  <div class="muted">${U.q?`“${esc(U.q)}” 검색 · `:""}${list.length}곳 ${U.q?'<button class="link" id="clr">검색 지우기</button>':""}</div>
+  ${U.mapMode?`<div class="mapwrap">${mapSVG(list)}<div class="mapnote">시연용 약도입니다. 정식 버전은 네이버 지도로 표시합니다. 진한 파랑 점이 인증 업체입니다.</div></div>
+    ${U.mapSel&&list.some(b=>b.id===U.mapSel)?`<div class="list">${bizRow(bizOf(U.mapSel))}</div>`:`<p class="muted">지도의 점을 누르면 업체가 보입니다.</p>`}
     ${list.some(b=>b.region==="재경")?`<h3>재경 업체</h3><div class="list">${list.filter(b=>b.region==="재경").map(bizRow).join("")}</div>`:""}`
   :`<div class="list">${list.length?list.map(bizRow).join(""):'<div class="empty">조건에 맞는 업체가 없습니다. 필터를 바꿔 보세요.</div>'}</div>`}`;
 }
-function vDetail(){
-  const b=S.businesses.find(x=>x.id===S.detail);if(!b)return '<div class="empty">업체를 찾을 수 없습니다.</div>';
-  const c=catOf(b.cat);const fav=S.favs.has(b.id);
-  return `
-  ${S.fromQR?`<div class="qrland">QR로 접속하셨습니다. 앱을 설치하지 않아도 업체 정보를 볼 수 있습니다.</div>`:`<button class="back" data-back>← 뒤로</button>`}
-  <div class="detail-hero" style="background:${c.color}">
-    <div class="pills">${b.cert?'<span class="pill cert">남녕인의 집 인증</span>':'<span class="pill reg">등록 업체</span>'}${b.mileage?'<span class="pill mil">마일리지 가맹</span>':""}</div>
-    <div class="nm">${esc(b.name)}</div>
-    <div style="opacity:.9;font-size:14px">${c.name} · ${esc(b.region)}</div>
+function vBoard(){
+  const f=U.seg.board;const list=S.posts.filter(p=>f==="all"||p.type===f).sort((a,b)=>b.at-a.at);
+  return `<section class="card"><h3>협업 · 구인 · 견적 게시판</h3><p class="muted" style="margin-top:4px">동문 기업끼리 공동 판로, 채용, 견적을 주고받는 회원 전용 공간입니다.</p></section>
+  ${seg("board",[["all","전체"],["협업","협업"],["구인","구인"],["견적","견적"]])}
+  ${canPost()?`<button class="btn pri" id="newpost">새 제안 올리기</button>`:`<p class="muted">글쓰기는 업체 대표 회원이 할 수 있습니다. 댓글은 누구나 달 수 있습니다.</p>`}
+  <div class="list">${list.map(p=>{const a=mem(p.author),b=a&&bizOf(a.bizId);return `<button class="card post" data-post="${p.id}"><span class="h"><span class="tag">${p.type}</span><span class="muted">${fmt(p.at)}</span></span><strong>${esc(p.title)}</strong><span class="muted">${b?esc(b.name.replace("(예시) ","")):esc(a?.name)} · ${a?a.cls+"회":""} · 댓글 ${p.comments.length}</span></button>`;}).join("")||'<div class="empty">글이 없습니다.</div>'}</div>`;
+}
+function vPost(){
+  const p=S.posts.find(x=>x.id===U.post);if(!p){U.post=null;return vBoard();}
+  const a=mem(p.author),b=a&&bizOf(a.bizId);
+  return `${back("data-postback","← 목록")}
+  <article class="card stack"><span class="tag">${p.type}</span><h2>${esc(p.title)}</h2><span class="muted">${esc(a.name)} ${a.cls}회${b?" · "+esc(b.name):""} · ${fmt(p.at)}</span><p>${esc(p.body)}</p>
+  ${b?`<button class="btn sm" data-open="${b.id}" style="align-self:flex-start">작성자 업체 보기</button>`:""}
+  ${p.comments.map(c=>{const w=mem(c.by);return `<div class="comment"><strong>${esc(w?.name)}</strong> <span class="muted">${w?w.cls+"회":""} · ${fmt(c.at)}</span><div>${esc(c.text)}</div></div>`;}).join("")}</article>
+  <form id="cmtf" class="stack"><label for="cmt" class="sr">댓글</label><textarea id="cmt" placeholder="댓글로 협업을 제안하세요" style="border:1.5px solid var(--line);border-radius:10px;padding:10px;min-height:64px"></textarea><button class="btn dark" type="submit">댓글 등록</button></form>`;
+}
+function cardHTML(m){const b=bizOf(m.bizId);return `<div class="ncard"><span class="tag">${esc(m.division)}</span><span class="nm">${esc(m.name)} <span class="muted">${m.cls}회</span></span>
+  <span>${esc(m.title)}${b?` · <button class="link" data-open="${b.id}">${esc(b.name)}</button>`:""}</span><span class="muted">${m.showPhone?esc(m.phone):"연락처 비공개"}${m.mentor?` · 멘토(${esc(m.mentor)})`:""}</span></div>`;}
+function vCards(){
+  const q=U.cardQ.toLowerCase();
+  const list=S.members.filter(m=>m.verified&&m.consents.profile).filter(m=>U.cardDiv==="all"||m.division===U.cardDiv)
+    .filter(m=>!q||(m.name+m.cls+"회"+(bizOf(m.bizId)?.name||"")+m.division+m.title).toLowerCase().includes(q)).sort((a,b)=>a.cls-b.cls);
+  return `<p class="muted">공개에 동의한 동문 경제인만 보입니다. 연락처는 본인이 공개를 고른 경우에만 표시합니다.</p>
+  <div class="toolbar"><label for="cq" class="sr">명함 검색</label><input class="f" id="cq" type="search" placeholder="이름·기수·업체" value="${esc(U.cardQ)}" style="flex:1;min-width:0">
+  <label for="cd" class="sr">분과</label><select class="f" id="cd"><option value="all">전체 분과</option>${DIVS.map(d=>`<option ${U.cardDiv===d?"selected":""}>${d}</option>`).join("")}</select></div>
+  <div class="list">${list.map(cardHTML).join("")||'<div class="empty">조건에 맞는 명함이 없습니다.</div>'}</div>`;
+}
+
+/* 02 남녕인의집 — F04~F07 안내·F14·F16 */
+function vHouse(){
+  const sub=U.sub.house;let body;
+  if(sub==="promo"){
+    const certs=S.businesses.filter(b=>b.cert&&b.status==="approved").sort((a,b)=>b.cert.issued-a.cert.issued);
+    const near=certs.filter(b=>b.region!=="재경").sort((a,b)=>km(a)-km(b)).slice(0,6);
+    body=`<section class="card stack"><h3>「남녕인의 집」 인증제</h3>
+      <p>남녕고 동문이 운영하는 사업장임을 총동문회가 확인하고 인증 현판을 드립니다. 현판의 QR을 찍으면 누구나 앱 설치 없이 업체 정보를 볼 수 있습니다.</p>
+      <p class="muted">1. 등록 신청·동의 → 2. 동문 확인 → 3. 정보 검수 → 4. 승인·인증번호 → 5. QR 현판 부착<br>인증은 1년마다 갱신합니다.</p>
+      <div class="grid2"><button class="btn pri" data-go-reg>인증 신청하기</button><button class="btn" id="scanhelp">QR 찍는 법</button></div></section>
+    <section><div class="sechead"><h2>내 주변 남녕인의 집</h2><span class="muted">기준: ${CENTER.name}</span></div>
+      <div class="hscroll" style="margin-top:10px">${near.map(b=>`<button class="card mini" data-open="${b.id}"><span class="pill cert">인증</span> <span class="muted">${distTxt(b)}</span><div class="nm" style="margin-top:6px">${esc(b.name)}</div><div class="muted">${catOf(b.cat).name} · ${esc(b.benefit)}</div></button>`).join("")}</div></section>
+    <section><h2>인증 업체 ${certs.length}곳</h2><div class="list" style="margin-top:10px">${certs.map(bizRow).join("")}</div></section>`;
+  }else if(sub==="book"){
+    body=vBook();
+  }else if(sub==="mile"){
+    const mil=S.businesses.filter(b=>b.mileage&&b.status==="approved");
+    body=`<section class="card"><span class="muted">내 동문 마일리지 (예시)</span><div class="big">${S.myMileage.toLocaleString()} P</div>
+      <p class="muted" style="margin-top:6px">가맹점 결제 금액의 일부가 적립되고, 적립금의 일부는 동문회관 건립기금으로 함께 쌓입니다.</p></section>
+    <section class="card"><h3>이렇게 쓰여요</h3><ol style="margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:4px"><li>가맹점에서 동문 인증 후 결제</li><li>결제액의 1~3% 적립 (업체별)</li><li>다른 가맹점에서 현금처럼 사용</li></ol>
+      <p class="muted" style="margin-top:8px">마일리지 앱 연동(바로가기·가맹점 데이터)은 운영 측과 협의 후 제공됩니다.</p></section>
+    <section><h2>마일리지 가맹점 ${mil.length}곳</h2><div class="list" style="margin-top:10px">${mil.map(bizRow).join("")}</div></section>`;
+  }else{
+    const sp=S.sponsors.map(bizOf).filter(Boolean);
+    body=`<section class="card"><h3>동문 업체 후원</h3><p style="margin-top:4px">총동문회 행사(체육대회·어울림마당·장학사업)에 동문 업체가 물품·현금으로 함께합니다. 후원 업체는 앱과 행사 책자에 소개됩니다.</p></section>
+    <section><h2>이번 시즌 후원 업체</h2><div class="list" style="margin-top:10px">${sp.map(bizRow).join("")}</div></section>
+    <section class="card stack"><h3>후원 참여</h3><p class="muted">후원 품목과 규모를 알려주시면 사무국이 연락드립니다.</p><button class="btn pri" id="spon">후원 의사 남기기</button></section>`;
+  }
+  return secWrap("house",body);
+}
+function vBook(){
+  const ads=S.businesses.filter(b=>b.ad&&b.ad.on&&b.status==="approved").sort((a,b)=>(a.ad.size==="전면"?0:1)-(b.ad.size==="전면"?0:1));
+  return `<p class="muted">어울림마당 광고책자의 디지털판입니다. 옆으로 넘기거나 아래 버튼을 누르세요.</p>
+  <div class="book" id="book" tabindex="0" aria-label="광고책자 페이지">
+    <div class="page cover"><div style="font-size:13px;letter-spacing:3px;color:#c9d8e6">남녕고등학교 총동문회</div><div class="pn" style="margin-top:6px">2027 남녕 어울림마당<br>광고책자</div><div style="color:#c9d8e6;font-size:14px">동문 업체 ${ads.length}곳 수록 · 디지털판</div></div>
+    ${ads.map((b,i)=>`<div class="page ${b.ad.size==="전면"?"full":""}"><span class="size">${b.ad.size} 광고 · ${i+1}/${ads.length}</span>
+      <div class="pn">${esc(b.name.replace("(예시) ",""))}</div><div class="copy">${esc(b.ad.copy||b.intro)}</div>
+      <div class="pb"><div style="background:rgba(255,255,255,.14);border-radius:10px;padding:10px">동문 혜택 · ${esc(b.benefit)}</div>
+      <div style="font-size:13px;opacity:.9">${esc(b.addr)} · ${esc(b.phone)}</div><button class="btn" data-open="${b.id}">업체 상세 보기</button></div></div>`).join("")}
   </div>
+  <div class="bookctl"><button class="btn sm" id="bprev">이전</button><span class="muted">${ads.length+1}쪽</span><button class="btn sm" id="bnext">다음</button></div>`;
+}
+
+/* 03 위원회 활동현황 — F10·F17 */
+function vAct(){
+  const sub=U.sub.act;let body;
+  if(sub==="meet"){
+    body=`<div class="list">${S.meetings.map(m=>`<div class="card post"><div class="h"><span class="tag">${m.no}</span><span class="pill ${m.state==="완료"?"cert":"wait"}">${m.state}</span><span class="muted">${m.date}</span></div><strong>${esc(m.title)}</strong><span class="muted">${esc(m.body)}</span></div>`).join("")}</div>
+    <p class="muted">회의록 전문은 위원에게만 공개됩니다.</p>`;
+  }else if(sub==="biz"){
+    body=`<section class="card gate"><h3>주요 사업 진행 현황 (예시)</h3>
+      ${S.projects.map(p=>`<div><div class="row"><span>${p.name}</span><span class="muted">${p.stage}</span></div><div class="bar"><i style="width:${p.pct}%"></i></div></div>`).join("")}</section>
+    <section class="card"><h3>협의회 구성</h3><dl class="kv" style="margin-top:6px"><dt>소속</dt><dd>남녕고등학교 총동문회</dd><dt>명칭</dt><dd>남녕경제인협의회</dd><dt>분과</dt><dd>${DIVS.join(" · ")}</dd></dl></section>`;
+  }else if(sub==="notice"){
+    body=`<section class="card">${S.notices.map(n=>`<div class="notice"><span class="tag">${n.tag}</span><strong>${esc(n.title)}</strong><span class="muted">${esc(n.body)}</span><span class="d">${esc(n.date)}${n.place?` · ${esc(n.place)}`:""}</span></div>`).join("")}</section>`;
+  }else body=vMentor();
+  return secWrap("act",body);
+}
+function vMentor(){
+  const mentors=S.members.filter(m=>m.mentor&&m.verified),mine=S.mentoring.filter(r=>r.mine);
+  return `<p class="muted">재학생과 청년 동문이 업종별 선배 경제인에게 진로·취업·창업 상담을 신청합니다. 운영진이 멘토를 연결해 드립니다.</p>
+  <section><h3>멘토 ${mentors.length}명</h3><div class="list" style="margin-top:8px">${mentors.map(m=>{const b=bizOf(m.bizId);return `<div class="ncard"><span class="tag">${esc(m.mentor)}</span><span class="nm">${esc(m.name)} <span class="muted">${m.cls}회</span></span><span class="muted">${b?esc(b.name):""} · ${esc(m.title)}</span></div>`;}).join("")}</div></section>
+  <form id="mentf" class="card stack" novalidate><h3>상담 신청</h3>
+    <div class="grid2"><div class="fld"><label for="mt_kind">구분</label><select id="mt_kind"><option>재학생</option><option>청년 동문</option></select></div>
+    <div class="fld"><label for="mt_field">희망 분야</label><select id="mt_field">${[...new Set(mentors.map(m=>m.mentor))].map(f=>`<option>${esc(f)}</option>`).join("")}</select></div></div>
+    <div class="fld"><label for="mt_name">이름 (학년 또는 기수) <span class="req">*</span></label><input type="text" id="mt_name" placeholder="예: 홍길동 (2학년)"></div>
+    <div class="fld"><label for="mt_msg">상담하고 싶은 내용 <span class="req">*</span></label><textarea id="mt_msg"></textarea></div>
+    <label class="check"><input type="checkbox" id="mt_g">재학생은 보호자 또는 담당 교사 확인을 받았습니다.</label>
+    <label class="check"><input type="checkbox" id="mt_c">[필수] 상담 연결을 위한 개인정보 수집·이용에 동의합니다.</label>
+    <div class="err" id="mterr" role="alert"></div><button class="btn pri" type="submit">신청하기</button></form>
+  ${mine.length?`<section><h3>내 신청</h3><div class="list" style="margin-top:8px">${mine.map(r=>`<div class="card"><strong>${esc(r.field)}</strong> · ${esc(r.name)}<div class="pills"><span class="pill ${r.status==="신청"?"wait":"cert"}">${r.status}</span>${r.mentor?`<span class="pill reg">멘토 ${esc(mem(r.mentor).name)}</span>`:""}</div></div>`).join("")}</div></section>`:""}`;
+}
+
+/* 04 동문회관건립 — F15·F20 */
+function vHall(){
+  const sub=U.sub.hall,f=S.fund;let body;
+  const pct=Math.min(100,f.raised/f.goal*100);
+  if(sub==="plan"){
+    const steps=[["done","건립 필요성 공감대","1차 회의에서 논의 (2026.10)"],["now","건립추진위원회 구성","이사회 상정 예정 (2026.12)"],["","부지·규모 검토","후보지 비교, 활용 계획"],["","설계·인허가","동문 건축사 참여"],["","착공·준공","기금 목표 달성 후"]];
+    body=`<section class="card"><h3>왜 동문회관인가</h3><p style="margin-top:4px">동문 모임·후배 멘토링·경제인 교류가 한곳에서 이뤄지는 남녕인의 거점을 만듭니다.</p></section>
+    <section class="card"><h3>추진 일정 (예시)</h3><ol class="timeline" style="margin-top:10px">${steps.map(([c,t,d],i)=>`<li class="${c}"><span class="b">${c==="done"?"✓":i+1}</span><div><strong>${t}</strong><div class="muted">${d}</div></div></li>`).join("")}</ol></section>`;
+  }else if(sub==="fund"){
+    const mx=Math.max(...f.byClass.map(r=>r[1]));
+    body=`<div class="card" style="background:#fbf6ea;border-color:#efe0bd"><strong>${f.decided?"건립 의결 완료":"건립 의결 전 · 시연용 가상 수치"}</strong><p class="muted">총동문회 의결 후 실제 모금 현황으로 공개합니다.</p></div>
+    <section class="card stack"><span class="muted">건립기금 모금 현황</span><div class="big">${won(f.raised)}</div><div class="bar" style="height:12px"><i style="width:${pct}%"></i></div>
+      <div class="muted" style="display:flex;justify-content:space-between"><span>목표 ${won(f.goal)}</span><span>${pct.toFixed(1)}% · ${f.people}명 참여</span></div></section>
+    <section class="card stack"><h3>기수별 참여 상위</h3>${f.byClass.map(([c,v])=>`<div class="hbar"><span>${c}회</span><div class="bar"><i style="width:${v/mx*100}%"></i></div><span class="v">${won(v)}</span></div>`).join("")}
+      <p class="muted">기부는 자발적이며 기수별 의무 할당은 하지 않습니다.</p></section>
+    <section class="card"><h3>최근 후원</h3><table class="t" style="margin-top:6px"><tbody>${f.donors.slice(0,6).map(d=>`<tr><td>${esc(d.name)} <span class="muted">${d.cls}회</span></td><td class="n">${won(d.amt)}</td></tr>`).join("")}</tbody></table></section>`;
+  }else if(sub==="give"){
+    body=`<form class="card stack" id="givef" novalidate><h3>건립기금 약정</h3>
+      <div class="grid2"><div class="fld"><label for="g_n">이름·업체명 <span class="req">*</span></label><input type="text" id="g_n" value="${esc(me()?.name||"")}"></div><div class="fld"><label for="g_c">졸업 기수 <span class="req">*</span></label><input type="text" id="g_c" inputmode="numeric" placeholder="예: 23" value="${me()?me().cls:""}"></div></div>
+      <div class="fld"><span>약정 금액</span><div class="amts">${[100000,300000,1000000,3000000].map((a,i)=>`<label><input type="radio" name="g_a" value="${a}" ${i===1?"checked":""}>${won(a)}</label>`).join("")}</div></div>
+      <div class="fld"><label for="g_k">방식</label><select id="g_k"><option>일시</option><option>매월 정기</option></select></div>
+      <label class="check"><input type="checkbox" id="g_p" checked>후원자 명단에 이름 공개</label>
+      <div class="err" id="gerr" role="alert"></div><button class="btn pri" type="submit">약정하기</button>
+      <span class="muted">시제품에서는 결제 없이 명단과 모금액에만 반영됩니다. 특별계좌가 열리면 납입 방법을 알려드립니다.</span></form>`;
+  }else{
+    body=!isMember()?lock("후원·재정 공개"):vLedger();
+  }
+  return secWrap("hall",body);
+}
+function vLedger(){
+  const pub=S.ledger.filter(l=>l.published).sort((a,b)=>b.date-a.date);
+  const sum=t=>pub.filter(l=>l.type===t).reduce((a,l)=>a+l.amount,0),inc=sum("수입"),out=sum("지출");
+  const byP=PURPOSES.map(p=>[p,pub.filter(l=>l.purpose===p&&l.type==="수입").reduce((a,l)=>a+l.amount,0),pub.filter(l=>l.purpose===p&&l.type==="지출").reduce((a,l)=>a+l.amount,0)]).filter(r=>r[1]||r[2]);
+  const mx=Math.max(1,...byP.map(r=>Math.max(r[1],r[2])));
+  return `<div class="grid3"><div class="tile"><div class="n" style="font-size:18px">${won(inc)}</div><div class="l">공개 수입</div></div><div class="tile"><div class="n" style="font-size:18px">${won(out)}</div><div class="l">공개 지출</div></div><div class="tile"><div class="n" style="font-size:18px">${won(inc-out)}</div><div class="l">잔액</div></div></div>
+  <section class="card stack"><h3>목적별 수입·지출</h3>
+    ${byP.map(([p,i,o])=>`${i?`<div class="hbar"><span>${p} 수입</span><div class="bar"><i style="width:${i/mx*100}%"></i></div><span class="v">${won(i)}</span></div>`:""}${o?`<div class="hbar"><span>${p} 지출</span><div class="bar lt"><i style="width:${o/mx*100}%"></i></div><span class="v">${won(o)}</span></div>`:""}`).join("")}
+    <p class="muted">감사 확인을 거친 내역만 공개합니다. 광고 수익·후원금·건립기금은 목적별로 따로 관리합니다.</p></section>
+  <section class="card"><h3>공개된 내역</h3><div class="tablewrap"><table class="t" style="margin-top:6px"><thead><tr><th>일자</th><th>내용</th><th class="n">금액</th></tr></thead><tbody>
+    ${pub.map(l=>`<tr><td>${fmt(l.date).slice(5)}</td><td>${esc(l.memo)}<div class="muted">${l.type} · ${l.purpose}</div></td><td class="n" style="color:${l.type==="수입"?"var(--ok)":"var(--bad)"}">${l.type==="수입"?"+":"−"}${wonF(l.amount)}</td></tr>`).join("")}</tbody></table></div></section>`;
+}
+
+/* 업체 상세 — F03·F04 */
+function vDetail(){
+  const b=bizOf(U.detail);if(!b)return '<div class="empty">업체를 찾을 수 없습니다.</div>';
+  const fav=S.favs.includes(b.id),owner=S.members.find(m=>m.bizId===b.id);
+  return `
+  ${U.fromQR?`<div class="qrland">QR로 접속하셨습니다. 앱을 설치하지 않아도 업체 정보를 볼 수 있습니다.</div>`:back()}
+  <div class="detail-hero"><div class="pills">${b.cert?'<span class="pill cert">남녕인의 집 인증</span>':'<span class="pill reg">등록 업체</span>'}${b.mileage?'<span class="pill mil">마일리지 가맹</span>':""}</div>
+    <div class="nm">${esc(b.name)}</div><div style="opacity:.9;font-size:14px">${catOf(b.cat).name} · ${esc(b.region)}</div></div>
   <div class="benefit"><div class="k">동문 혜택</div><div>${esc(b.benefit)}</div></div>
   <div class="actions"><button class="btn pri" data-act="call">전화</button><button class="btn dark" data-act="route">길찾기</button><button class="btn" data-act="fav" aria-pressed="${fav}">${fav?"저장됨":"저장"}</button></div>
   <dl class="card kv">
     <dt>대표자</dt><dd>${b.showOwner?esc(b.owner):"비공개"}${b.showClass?` · ${b.cls}회 졸업`:""}</dd>
-    <dt>주소</dt><dd>${esc(b.addr)}</dd>
-    <dt>연락처</dt><dd>${b.showPhone?esc(b.phone):"비공개"}</dd>
-    <dt>영업시간</dt><dd>${esc(b.hours)}</dd>
-    <dt>소개</dt><dd>${esc(b.intro)}</dd>
+    <dt>주소</dt><dd>${esc(b.addr)}</dd><dt>연락처</dt><dd>${b.showPhone?esc(b.phone):"비공개"}</dd>
+    <dt>영업시간</dt><dd>${esc(b.hours)}</dd><dt>소개</dt><dd>${esc(b.intro)}</dd>
     ${b.cert?`<dt>인증번호</dt><dd style="font-variant-numeric:tabular-nums">${b.cert.no} · ${fmt(b.cert.expires)}까지</dd>`:""}
   </dl>
-  ${b.mileage?`<div class="card"><h3>마일리지 가맹점</h3><p class="muted" style="margin:4px 0 0">이 업체에서 동문 마일리지를 쓸 수 있습니다. 마일리지 앱 바로가기는 운영 측과 연동 협의 후 제공됩니다.</p></div>`:""}
-  <div class="card"><h3>네이버 플레이스</h3><p class="muted" style="margin:4px 0 0">리뷰·예약은 네이버 플레이스로 연결됩니다. 실제 버전에서 업체별 링크를 넣습니다.</p></div>
-  ${S.fromQR?`<button class="btn dark" id="explore">다른 남녕인의 집 둘러보기</button>`:""}`;
+  ${b.mileage?`<div class="card stack"><h3>마일리지 가맹점</h3><p class="muted">이 업체에서 동문 마일리지를 적립·사용할 수 있습니다.</p><button class="btn dark" data-act="mileage">마일리지 앱에서 열기</button></div>`:""}
+  ${owner&&owner.verified&&owner.consents.profile?`<button class="btn" data-card="${owner.id}">대표 명함 보기</button>`:""}
+  <div class="grid2"><button class="btn" data-act="share">링크 복사</button><a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(b.addr.replace(/○○/g,""))}" target="_blank" rel="noopener">네이버 지도</a></div>
+  ${U.fromQR?`<button class="btn dark" id="explore">남녕경제인협의회 둘러보기</button>`:""}`;
 }
-function vHouse(){
-  const certs=S.businesses.filter(b=>b.cert&&b.status==="approved");
-  return `
-  <section class="card" style="display:flex;flex-direction:column;gap:8px">
-    <h2>「남녕인의 집」 인증제</h2>
-    <p style="margin:0">남녕고 동문이 운영하는 사업장임을 총동문회가 확인하고 인증 현판을 드립니다. 현판의 QR을 찍으면 누구나 앱 설치 없이 업체 정보를 볼 수 있습니다.</p>
-    <div class="steps muted"><span>1. 등록 신청·동의 → 2. 동문 확인 → 3. 정보 검수 → 4. 승인·인증번호 → 5. QR 현판 부착</span><span>인증은 1년마다 갱신합니다.</span></div>
-    <button class="btn pri" data-go-reg>인증 신청하기</button>
-  </section>
-  <section><div class="sechead"><h2>인증 업체 ${certs.length}곳</h2></div>
-  <div class="list" style="margin-top:10px">${certs.sort((a,b)=>b.cert.issued-a.cert.issued).map(bizRow).join("")}</div></section>`;
+
+/* 알림함 — F13 */
+function vNotis(){
+  return `${back("data-home","← 홈")}<div class="sechead"><h2>알림</h2><button class="link" id="readall">모두 읽음</button></div>
+  <section class="card">${S.notis.length?S.notis.map(n=>`<div class="noti ${n.read?"":"unread"}"><span class="dot"></span><div><strong>${esc(n.title)}</strong><div class="muted">${esc(n.body)}</div>
+    <div class="toolbar" style="margin-top:4px"><span class="muted">${fmt(n.at)}</span>${n.link?`<button class="link" data-open="${n.link}" data-read="${n.id}">업체 보기</button>`:""}</div></div></div>`).join(""):'<div class="empty">알림이 없습니다.</div>'}</section>
+  <button class="btn" data-goto-me>알림 설정</button>`;
 }
-function vNews(){
-  return `<section class="card">${S.notices.map(n=>`<div class="notice"><span class="tag">${n.tag}</span><strong>${esc(n.title)}</strong><span class="muted">${esc(n.body)}</span><span class="d">${n.date}</span></div>`).join("")}</section>`;
-}
+
+/* 마이 — F08·F11·F12·F13 */
 function vMe(){
-  const my=S.businesses.find(b=>b.id===S.myBizId);
-  const favs=S.businesses.filter(b=>S.favs.has(b.id));
-  return `
-  <section class="card"><div class="sechead"><h3>동문 인증</h3><span class="pill wait">2단계 기능</span></div>
-    <p class="muted" style="margin:4px 0 0">휴대폰 본인확인 + 기수·이름 입력 후 운영진이 확인합니다. 시제품에서는 23회 동문으로 로그인된 상태를 가정합니다.</p></section>
-  <section><h2>내 업체 관리</h2>
-    <form class="card" id="myf" style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
-      <div class="muted">${esc(my.name)} · ${my.cert?my.cert.no:"미인증"}</div>
+  const m=me();
+  if(U.join)return vJoin();
+  const install=`<section class="card stack"><h3>휴대폰 홈 화면에 앱으로 설치</h3>
+    <p class="muted">안드로이드(크롬): 아래 버튼 또는 메뉴 ⋮ › 홈 화면에 추가<br>아이폰(사파리): 공유 버튼 › 홈 화면에 추가</p>
+    <button class="btn dark" id="install">홈 화면에 추가</button></section>`;
+  if(!m)return `${back("data-home","← 홈")}
+    <section class="card stack"><h2>동문 인증</h2>
+    <p>휴대폰 본인확인 또는 간편 로그인 후 이름·기수를 입력하면, 운영진이 동문 명부와 대조해 확인합니다.</p>
+    <button class="btn dark" data-go-join>휴대폰 본인확인으로 시작</button>
+    <div class="grid2"><button class="btn" data-sso="카카오">카카오로 시작</button><button class="btn" data-sso="네이버">네이버로 시작</button></div>
+    <button class="btn pri" data-quick>시연용 빠른 로그인 (23회 김도윤 · 업체 대표)</button></section>
+    <section class="card"><h3>로그인 없이 쓸 수 있는 것</h3><p class="muted" style="margin-top:4px">기업검색·지도·업체 상세·QR 화면·남녕인의집·활동현황·회관건립 현황·멘토링 신청은 누구나 쓸 수 있습니다.</p></section>
+    ${install}<button class="btn" data-go-reg>업체 등록 신청</button>`;
+  const favs=S.favs.map(bizOf).filter(Boolean),seen=S.recent.map(bizOf).filter(Boolean),my=m.bizId?bizOf(m.bizId):null,p=S.pushPrefs;
+  return `${back("data-home","← 홈")}
+  <section class="card stack"><div class="sechead"><h2>${esc(m.name)} <span class="muted">${m.cls}회</span></h2>${m.verified?'<span class="pill ok">동문 인증 완료</span>':'<span class="pill wait">동문 확인 대기</span>'}</div>
+    <p class="muted">${ROLES[m.role]}${my?` · ${esc(my.name)}`:""} · ${esc(m.division)}</p>
+    ${m.verified?"":`<p class="muted">운영진이 명부와 대조 중입니다. 시연: 운영진 화면 › 승인 › 회원 인증에서 승인해 보세요.</p>`}</section>
+  <section class="card"><h3>알림 설정</h3>
+    <label class="switch">신규 인증 업체 알림<input type="checkbox" data-pref="biz" ${p.biz?"checked":""}></label>
+    <label class="switch">회의·행사 안내<input type="checkbox" data-pref="event" ${p.event?"checked":""}></label>
+    <label class="switch">동문 혜택 변경 알림<input type="checkbox" data-pref="benefit" ${p.benefit?"checked":""}></label>
+    <label class="switch">이 휴대폰으로 알림 받기<input type="checkbox" id="bpush" ${S.browserPush?"checked":""}></label>
+    <p class="muted" style="margin-top:6px">수신에 동의한 항목만 보냅니다.</p></section>
+  <section class="card"><h3>개인정보 공개 범위</h3>
+    <label class="switch">명함첩에 내 프로필 공개<input type="checkbox" data-consent="profile" ${m.consents.profile?"checked":""}></label>
+    <label class="switch">명함첩에 연락처 공개<input type="checkbox" id="showphone" ${m.showPhone?"checked":""}></label></section>
+  <section><h2>저장한 업체</h2><div class="list" style="margin-top:10px">${favs.length?favs.map(bizRow).join(""):'<div class="empty">저장한 업체가 없습니다.</div>'}</div></section>
+  <section><h2>최근 본 업체</h2><div class="list" style="margin-top:10px">${seen.length?seen.slice(0,5).map(bizRow).join(""):'<div class="empty">최근 본 업체가 없습니다.</div>'}</div></section>
+  ${my?`<section><h2>내 업체 관리</h2>
+    <form class="card stack" id="myf" style="margin-top:10px"><div class="muted">${esc(my.name)} · ${my.cert?my.cert.no:"미인증"}</div>
       <div class="fld"><label for="mh">영업시간</label><input type="text" id="mh" value="${esc(my.hours)}"></div>
       <div class="fld"><label for="mb">동문 혜택</label><input type="text" id="mb" value="${esc(my.benefit)}"></div>
       <div class="fld"><label for="mi">소개</label><textarea id="mi">${esc(my.intro)}</textarea></div>
-      <button class="btn dark" type="submit">수정 내용 저장</button>
-      <span class="muted">대표가 직접 고치면 사무국의 갱신 업무가 줄어듭니다.</span>
-    </form></section>
-  ${S.myApps.length?`<section><h2>내 등록 신청</h2><div class="list" style="margin-top:10px">${S.myApps.map(a=>`<div class="card"><strong>${esc(a.name)}</strong><div class="pills"><span class="pill ${a.state==="승인"?"cert":a.state==="반려"?"reg":"wait"}">${a.state}</span></div>${a.reason?`<div class="muted">사유: ${esc(a.reason)}</div>`:""}</div>`).join("")}</div></section>`:""}
-  <section><div class="sechead"><h2>저장한 업체</h2><span class="pill wait">2단계 기능</span></div>
-    <div class="list" style="margin-top:10px">${favs.length?favs.map(bizRow).join(""):'<div class="empty">저장한 업체가 없습니다.</div>'}</div></section>
-  <button class="btn" data-go-reg>새 업체 등록 신청</button>`;
+      <button class="btn dark" type="submit">수정 내용 저장</button><span class="muted">혜택을 바꾸면 수신 동의한 동문에게 알림이 갑니다.</span></form></section>`:""}
+  ${S.myApps.length?`<section><h2>내 등록 신청</h2><div class="list" style="margin-top:10px">${S.myApps.map(a=>`<div class="card"><strong>${esc(a.name)}</strong><div class="pills"><span class="pill ${a.state==="승인"?"cert":a.state==="반려"?"bad":"wait"}">${a.state}</span></div>${a.reason?`<div class="muted">사유: ${esc(a.reason)}</div>`:""}</div>`).join("")}</div></section>`:""}
+  ${install}
+  <div class="grid2"><button class="btn" data-go-reg>새 업체 등록 신청</button><button class="btn" id="logout">로그아웃</button></div>`;
+}
+function vJoin(){
+  const j=U.join;
+  return `${back("data-joinback")}<h2>동문 인증</h2>
+  <form id="joinf" class="stack" novalidate>
+    <div class="fld"><label for="j_phone">휴대폰 번호 <span class="req">*</span></label><div class="toolbar"><input type="tel" id="j_phone" value="${esc(j.phone||"")}" placeholder="010-0000-0000" style="flex:1;min-width:0"><button class="btn sm" type="button" id="sendcode">인증번호 받기</button></div></div>
+    ${j.sent?`<div class="fld"><label for="j_code">인증번호 6자리 <span class="req">*</span></label><input type="text" id="j_code" inputmode="numeric" placeholder="시연용 인증번호: 123456"></div>`:""}
+    <div class="grid2"><div class="fld"><label for="j_name">이름 <span class="req">*</span></label><input type="text" id="j_name"></div><div class="fld"><label for="j_cls">졸업 기수 <span class="req">*</span></label><input type="text" id="j_cls" inputmode="numeric"></div></div>
+    <div class="fld"><label for="j_div">관심 분과</label><select id="j_div">${DIVS.map(d=>`<option>${d}</option>`).join("")}</select></div>
+    <div class="consent"><label class="check"><input type="checkbox" id="j_c1">[필수] 동문 확인을 위한 개인정보(이름·기수·휴대폰) 수집·이용 동의</label>
+    <label class="check"><input type="checkbox" id="j_c2">[선택] 동문 경제인 명함첩에 프로필 공개</label>
+    <label class="check"><input type="checkbox" id="j_c3" checked>[선택] 신규 업체·행사·혜택 알림 수신</label></div>
+    <div class="err" id="jerr" role="alert"></div><button class="btn pri" type="submit">동문 인증 신청</button>
+    <p class="muted">탈퇴하면 개인정보는 지체 없이 파기합니다.</p></form>`;
 }
 function vReg(){
-  return `<button class="back" data-back>← 뒤로</button>
-  <h2>업체 등록·인증 신청</h2>
-  <p class="muted" style="margin:0">신청 내용은 운영진이 동문 여부와 정보를 확인한 뒤 승인합니다.</p>
-  <form id="regf" style="display:flex;flex-direction:column;gap:12px" novalidate>
-    <div class="fld"><label for="r_name">상호 <span class="req">*</span></label><input type="text" id="r_name" required></div>
-    <div class="grid2">
-      <div class="fld"><label for="r_cat">업종 <span class="req">*</span></label><select id="r_cat">${CATS.map(c=>`<option value="${c.id}">${c.name}</option>`).join("")}</select></div>
-      <div class="fld"><label for="r_reg">지역 <span class="req">*</span></label><select id="r_reg">${REGIONS.map(r=>`<option>${r}</option>`).join("")}</select></div>
-    </div>
+  return `${back()}<h2>업체 등록·인증 신청</h2>
+  <p class="muted">신청 내용은 운영진이 동문 여부와 정보를 확인한 뒤 승인합니다.</p>
+  <form id="regf" class="stack" novalidate>
+    <div class="fld"><label for="r_name">상호 <span class="req">*</span></label><input type="text" id="r_name"></div>
+    <div class="grid2"><div class="fld"><label for="r_cat">업종 <span class="req">*</span></label><select id="r_cat">${CATS.map(c=>`<option value="${c.id}">${c.name}</option>`).join("")}</select></div>
+    <div class="fld"><label for="r_reg">지역 <span class="req">*</span></label><select id="r_reg">${REGIONS.map(r=>`<option>${r}</option>`).join("")}</select></div></div>
     <div class="fld"><label for="r_addr">주소 <span class="req">*</span></label><input type="text" id="r_addr"></div>
-    <div class="grid2">
-      <div class="fld"><label for="r_owner">대표자 이름 <span class="req">*</span></label><input type="text" id="r_owner"></div>
-      <div class="fld"><label for="r_cls">졸업 기수 <span class="req">*</span></label><input type="text" id="r_cls" inputmode="numeric" placeholder="예: 23"></div>
-    </div>
+    <div class="grid2"><div class="fld"><label for="r_owner">대표자 이름 <span class="req">*</span></label><input type="text" id="r_owner" value="${esc(me()?.name||"")}"></div>
+    <div class="fld"><label for="r_cls">졸업 기수 <span class="req">*</span></label><input type="text" id="r_cls" inputmode="numeric" value="${me()?me().cls:""}"></div></div>
     <div class="fld"><label for="r_phone">업체 연락처 <span class="req">*</span></label><input type="tel" id="r_phone"></div>
     <div class="fld"><label for="r_hours">영업시간</label><input type="text" id="r_hours"></div>
     <div class="fld"><label for="r_benefit">동문 혜택</label><input type="text" id="r_benefit" placeholder="예: 동문 확인 시 10% 할인"></div>
     <div class="fld"><label for="r_intro">업체 소개</label><textarea id="r_intro"></textarea></div>
     <div class="fld"><label for="r_file">사업자등록증 첨부</label><input type="file" id="r_file" accept="image/*,.pdf"></div>
-    <div class="consent"><strong style="font-size:14px">공개 범위 (본인 선택)</strong>
-      <label class="check"><input type="checkbox" id="s_owner" checked>대표자 이름 공개</label>
-      <label class="check"><input type="checkbox" id="s_cls" checked>졸업 기수 공개</label>
-      <label class="check"><input type="checkbox" id="s_phone" checked>업체 연락처 공개</label></div>
-    <div class="consent"><strong style="font-size:14px">동의</strong>
+    <div class="consent"><span>공개 범위 (본인 선택)</span>
+      <label class="check"><input type="checkbox" id="s_owner" checked>대표자 이름 공개</label><label class="check"><input type="checkbox" id="s_cls" checked>졸업 기수 공개</label><label class="check"><input type="checkbox" id="s_phone" checked>업체 연락처 공개</label></div>
+    <div class="consent"><span>동의</span>
       <label class="check"><input type="checkbox" id="c1">[필수] 개인정보 수집·이용에 동의합니다. (이름·기수·연락처, 인증 해지 시 파기)</label>
       <label class="check"><input type="checkbox" id="c2">[필수] 위에서 선택한 정보를 앱·지도·QR 화면에 공개하는 데 동의합니다.</label></div>
-    <div class="err" id="rerr" role="alert"></div>
-    <button class="btn pri" type="submit">신청서 제출</button>
-  </form>`;
+    <div class="err" id="rerr" role="alert"></div><button class="btn pri" type="submit">신청서 제출</button></form>`;
 }
 
-/* ---------- 운영진 화면 ---------- */
-function totals(){let t={view:0,qr:0,call:0,route:0};for(const k in S.logs)for(const e in t)t[e]+=S.logs[k][e];return t;}
+/* =========================================================
+   운영진 화면 — F06·F07·F09 외
+   ========================================================= */
+function totals(){const t={view:0,qr:0,call:0,route:0};for(const k in S.logs)for(const e in t)t[e]+=S.logs[k][e];return t;}
 function vDash(){
-  const all=S.businesses.filter(b=>b.status==="approved");const t=totals();
-  const owners=new Set(all.map(b=>b.owner+b.cls)).size;
-  const monthly=t.view+t.qr;
-  const g1=[["등록 업체",all.length,50,"곳"],["월 조회(상세+QR)",monthly,500,"회"],["업체 설문 ‘도움됨’",null,60,"%"],["운영 담당자",1,2,"명"]];
-  const top=[...all].sort((a,b)=>((S.logs[b.id]?.qr||0)-(S.logs[a.id]?.qr||0))).slice(0,5);
-  return `
+  const all=S.businesses.filter(b=>b.status==="approved"),t=totals();
+  const waitM=S.members.filter(m=>!m.verified).length,waitR=S.mentoring.filter(r=>r.status==="신청").length;
+  const g1=[["등록 업체",all.length,50,"곳"],["월 조회(상세+QR)",t.view+t.qr,500,"회"],["업체 설문 ‘도움됨’",null,60,"%"],["운영 담당자",S.members.filter(m=>m.role==="staff"||m.role==="admin").length,2,"명"]];
+  const top=[...all].sort((a,b)=>(S.logs[b.id]?.qr||0)-(S.logs[a.id]?.qr||0)).slice(0,5);
+  return `<h2>관리자 대시보드</h2>
   <div class="grid2">
     <div class="tile"><div class="n">${all.length}</div><div class="l">등록 업체 (인증 ${all.filter(b=>b.cert).length})</div></div>
-    <div class="tile"><div class="n">${S.pending.length}</div><div class="l">승인 대기 신청</div></div>
+    <div class="tile"><div class="n">${S.pending.length+waitM+waitR}</div><div class="l">처리 대기 (업체 ${S.pending.length}·회원 ${waitM}·멘토링 ${waitR})</div></div>
     <div class="tile"><div class="n">${t.qr}</div><div class="l">QR 스캔</div></div>
     <div class="tile"><div class="n">${t.view}</div><div class="l">업체 상세 조회</div></div>
+    <div class="tile"><div class="n">${S.members.filter(m=>m.verified).length}</div><div class="l">인증 회원</div></div>
+    <div class="tile"><div class="n">${t.call+t.route}</div><div class="l">전화·길찾기 연결</div></div>
   </div>
   <section class="card gate"><div class="sechead"><h3>0단계 → 1단계 판단 기준</h3><span class="muted">기획안 Ⅸ-3</span></div>
     ${g1.map(([l,v,goal,u])=>`<div><div class="row"><span>${l}</span><span>${v==null?"설문 전":`${v}${u} / ${goal}${u}`}</span></div><div class="bar"><i style="width:${v==null?0:Math.min(100,v/goal*100)}%"></i></div></div>`).join("")}
     <span class="muted">시제품 숫자는 시범운영 한 달을 가정한 예시입니다.</span></section>
-  <section class="card"><h3>QR 스캔 상위 업체</h3>
-    <table class="t" style="margin-top:6px"><thead><tr><th>업체</th><th style="text-align:right">QR</th><th style="text-align:right">조회</th></tr></thead>
-    <tbody>${top.map(b=>`<tr><td>${esc(b.name)}</td><td class="n">${S.logs[b.id]?.qr||0}</td><td class="n">${S.logs[b.id]?.view||0}</td></tr>`).join("")}</tbody></table></section>
-  <section class="card"><h3>참여 경제인</h3><p style="margin:4px 0 0"><strong>${owners}명</strong> <span class="muted">· 제주시 ${all.filter(b=>b.region==="제주시").length}, 서귀포시 ${all.filter(b=>b.region==="서귀포시").length}, 재경 ${all.filter(b=>b.region==="재경").length}곳</span></p></section>`;
+  <section class="card"><h3>QR 스캔 상위 업체</h3><div class="tablewrap"><table class="t" style="margin-top:6px"><thead><tr><th>업체</th><th class="n">QR</th><th class="n">조회</th></tr></thead>
+    <tbody>${top.map(b=>`<tr><td>${esc(b.name)}</td><td class="n">${S.logs[b.id]?.qr||0}</td><td class="n">${S.logs[b.id]?.view||0}</td></tr>`).join("")}</tbody></table></div></section>`;
 }
 function vApprove(){
-  if(!S.pending.length)return '<div class="empty">검토할 신청이 없습니다.</div>';
-  return `<p class="muted" style="margin:0">동문 확인과 정보 검수를 마쳐야 승인할 수 있습니다.</p>`+S.pending.map(p=>`
-  <section class="card" style="display:flex;flex-direction:column;gap:10px">
-    <div class="sechead"><strong>${esc(p.name)}</strong><span class="pill wait">검토 중</span></div>
-    <dl class="kv" style="margin:0"><dt>업종·지역</dt><dd>${catOf(p.cat).name} · ${esc(p.region)}</dd><dt>대표자</dt><dd>${esc(p.owner)} · ${esc(p.cls)}회 ${p.showOwner?"":"(이름 비공개 선택)"}</dd><dt>주소</dt><dd>${esc(p.addr)}</dd><dt>혜택</dt><dd>${esc(p.benefit||"-")}</dd><dt>신청일</dt><dd>${fmt(p.submitted)}</dd></dl>
-    <div class="steps">
+  const s=U.seg.approve,waitM=S.members.filter(m=>!m.verified),waitR=S.mentoring.filter(r=>r.status!=="완료");
+  let body="";
+  if(s==="biz")body=S.pending.length?S.pending.map(p=>`
+    <section class="card stack"><div class="sechead"><strong>${esc(p.name)}</strong><span class="pill wait">검토 중</span></div>
+      <dl class="kv"><dt>업종·지역</dt><dd>${catOf(p.cat).name} · ${esc(p.region)}</dd><dt>대표자</dt><dd>${esc(p.owner)} · ${esc(p.cls)}회 ${p.showOwner?"":"(이름 비공개 선택)"}</dd><dt>주소</dt><dd>${esc(p.addr)}</dd><dt>혜택</dt><dd>${esc(p.benefit||"-")}</dd><dt>신청일</dt><dd>${fmt(p.submitted)}</dd></dl>
       <label class="check"><input type="checkbox" data-chk="${p.id}:alumni" ${p.checks.alumni?"checked":""}>동문 확인 (명부 대조 또는 기수 대표 확인)</label>
       <label class="check"><input type="checkbox" data-chk="${p.id}:info" ${p.checks.info?"checked":""}>정보 검수 (사업자등록증·주소·연락처)</label>
-    </div>
-    <div class="grid2"><button class="btn" data-reject="${p.id}">반려</button><button class="btn pri" data-approve="${p.id}" ${p.checks.alumni&&p.checks.info?"":"disabled"}>승인·인증번호 발급</button></div>
-  </section>`).join("");
+      <div class="grid2"><button class="btn" data-reject="${p.id}">반려</button><button class="btn pri" data-approve="${p.id}" ${p.checks.alumni&&p.checks.info?"":"disabled"}>승인·인증번호 발급</button></div></section>`).join(""):'<div class="empty">검토할 업체 신청이 없습니다.</div>';
+  else if(s==="member")body=waitM.length?waitM.map(m=>`<section class="card stack"><div class="sechead"><strong>${esc(m.name)} · ${m.cls}회</strong><span class="pill wait">확인 대기</span></div>
+      <p class="muted">관심 분과 ${esc(m.division)} · 신청 ${fmt(m.requested)} · 휴대폰 본인확인 완료</p>
+      <div class="grid2"><button class="btn" data-mreject="${m.id}">반려</button><button class="btn pri" data-mok="${m.id}">동문 확인 승인</button></div></section>`).join(""):'<div class="empty">확인할 회원이 없습니다.</div>';
+  else body=waitR.length?waitR.map(r=>{const ms=S.members.filter(m=>m.mentor&&m.verified);return `<section class="card stack"><div class="sechead"><strong>${esc(r.name)}</strong><span class="pill ${r.status==="신청"?"wait":"cert"}">${r.status}</span></div>
+      <p><span class="tag">${esc(r.kind)} · ${esc(r.field)}</span><br>${esc(r.msg)}</p>${r.kind==="재학생"?`<p class="muted">보호자·교사 확인 ${r.guardian?"완료":"미확인"}</p>`:""}
+      ${r.status==="신청"?`<div class="toolbar"><label for="ms_${r.id}" class="sr">멘토 선택</label><select class="f" id="ms_${r.id}" style="flex:1">${ms.map(m=>`<option value="${m.id}" ${m.mentor===r.field?"selected":""}>${esc(m.name)} ${m.cls}회 · ${esc(m.mentor)}</option>`).join("")}</select><button class="btn sm pri" data-match="${r.id}">매칭</button></div>`
+      :`<div class="toolbar"><span class="muted">멘토 ${esc(mem(r.mentor).name)}</span><button class="btn sm" data-done="${r.id}">상담 완료 처리</button></div>`}</section>`;}).join(""):'<div class="empty">진행 중인 멘토링이 없습니다.</div>';
+  return `<h2>승인</h2>${seg("approve",[["biz",`업체 신청 ${S.pending.length}`],["member",`회원 인증 ${waitM.length}`],["mentor",`멘토링 ${S.mentoring.filter(r=>r.status==="신청").length}`]])}${body}`;
 }
 function vCert(){
   const certs=S.businesses.filter(b=>b.cert).sort((a,b)=>b.cert.issued-a.cert.issued);
   const soon=certs.filter(b=>(b.cert.expires-TODAY)/864e5<60).length;
-  return `<div class="grid2"><div class="tile"><div class="n">${certs.length}</div><div class="l">유효 인증</div></div><div class="tile"><div class="n">${certs.filter(b=>!b.plaque).length}</div><div class="l">현판 제작·부착 대기</div></div></div>
+  return `<h2>인증·QR 관리</h2>
+  <div class="grid2"><div class="tile"><div class="n">${certs.length}</div><div class="l">유효 인증</div></div><div class="tile"><div class="n">${certs.filter(b=>!b.plaque).length}</div><div class="l">현판 제작·부착 대기</div></div></div>
   ${soon?`<p class="muted">60일 안에 갱신할 업체 ${soon}곳</p>`:""}
-  <div class="list">${certs.map(b=>`<div class="card" style="display:flex;justify-content:space-between;gap:10px;align-items:center">
-    <div><strong>${esc(b.name)}</strong><div class="muted" style="font-variant-numeric:tabular-nums">${b.cert.no} · 만료 ${fmt(b.cert.expires)}</div>
-    <div class="pills"><span class="pill ${b.plaque?"mil":"wait"}">${b.plaque?"현판 부착 완료":"현판 대기"}</span></div></div>
-    <button class="btn dark" data-plaque="${b.id}">현판·QR</button></div>`).join("")}</div>`;
+  <div class="list">${certs.map(b=>`<div class="card stack"><div class="sechead"><strong>${esc(b.name)}</strong><span class="pill ${b.plaque?"ok":"wait"}">${b.plaque?"현판 부착":"현판 대기"}</span></div>
+    <div class="muted" style="font-variant-numeric:tabular-nums">${b.cert.no} · 발급 ${fmt(b.cert.issued)} · 만료 ${fmt(b.cert.expires)}</div>
+    <div class="grid3"><button class="btn sm dark" data-plaque="${b.id}">현판·QR</button><button class="btn sm" data-renew="${b.id}">1년 갱신</button><button class="btn sm danger" data-revoke="${b.id}">인증 해지</button></div></div>`).join("")}</div>`;
+}
+function vOps(){
+  const s=U.seg.ops;let body="";
+  if(s==="notice")body=`<form id="ntf" class="card stack" novalidate><h3>공지·행사 등록</h3>
+      <div class="grid2"><div class="fld"><label for="nt_tag">구분</label><select id="nt_tag"><option>공지</option><option>행사</option><option>결과</option><option>모집</option></select></div><div class="fld"><label for="nt_date">일시</label><input type="text" id="nt_date" placeholder="예: 2027.03.14 18:00"></div></div>
+      <div class="fld"><label for="nt_title">제목 <span class="req">*</span></label><input type="text" id="nt_title"></div>
+      <div class="fld"><label for="nt_place">장소</label><input type="text" id="nt_place"></div>
+      <div class="fld"><label for="nt_body">내용</label><textarea id="nt_body"></textarea></div>
+      <label class="check"><input type="checkbox" id="nt_push" checked>알림 수신 동의 회원에게 알림 보내기</label>
+      <button class="btn pri" type="submit">등록</button></form>
+    <section class="card">${S.notices.map(n=>`<div class="notice"><span class="tag">${n.tag}</span><strong>${esc(n.title)}</strong><span class="d">${esc(n.date)}</span><button class="link" data-ndel="${n.id}" style="align-self:flex-start;color:var(--bad)">삭제</button></div>`).join("")}</section>`;
+  else if(s==="ledger"){const L=[...S.ledger].sort((a,b)=>b.date-a.date);body=`<form id="lgf" class="card stack" novalidate><h3>재정 내역 입력</h3>
+      <div class="grid2"><div class="fld"><label for="lg_type">구분</label><select id="lg_type"><option>수입</option><option>지출</option></select></div><div class="fld"><label for="lg_pur">목적</label><select id="lg_pur">${PURPOSES.map(p=>`<option>${p}</option>`).join("")}</select></div></div>
+      <div class="grid2"><div class="fld"><label for="lg_amt">금액(원) <span class="req">*</span></label><input type="number" id="lg_amt" min="1"></div><div class="fld"><label for="lg_ev">증빙</label><select id="lg_ev"><option>영수증</option><option>세금계산서</option><option>입금 내역</option><option>지급 확인서</option></select></div></div>
+      <div class="fld"><label for="lg_memo">내용 <span class="req">*</span></label><input type="text" id="lg_memo"></div><button class="btn pri" type="submit">입력</button>
+      <p class="muted">입력 → 감사 확인 → 공개 순서입니다. 감사 확인 전에는 공개할 수 없습니다.</p></form>
+    <div class="list">${L.map(l=>`<div class="card stack"><div class="sechead"><strong>${esc(l.memo)}</strong><span style="font-variant-numeric:tabular-nums;color:${l.type==="수입"?"var(--ok)":"var(--bad)"}">${l.type==="수입"?"+":"−"}${wonF(l.amount)}</span></div>
+      <span class="muted">${fmt(l.date)} · ${l.purpose} · 증빙 ${esc(l.evidence)}</span>
+      <div class="toolbar"><label class="check"><input type="checkbox" data-aud="${l.id}" ${l.audited?"checked":""}>감사 확인</label><label class="check"><input type="checkbox" data-pub="${l.id}" ${l.published?"checked":""} ${l.audited?"":"disabled"}>앱에 공개</label></div></div>`).join("")}</div>`;}
+  else if(s==="book")body=`<p class="muted">디지털 광고책자에 실을 업체와 광고 크기를 정합니다.</p><div class="list">${S.businesses.filter(b=>b.status==="approved").map(b=>`<div class="card stack"><label class="check"><input type="checkbox" data-adon="${b.id}" ${b.ad.on?"checked":""}>${esc(b.name)}</label>
+      ${b.ad.on?`<div class="toolbar"><label for="as_${b.id}" class="sr">크기</label><select class="f" id="as_${b.id}" data-adsize="${b.id}"><option ${b.ad.size==="전면"?"selected":""}>전면</option><option ${b.ad.size==="반면"?"selected":""}>반면</option></select>
+      <label for="ac_${b.id}" class="sr">광고 문구</label><input class="f" id="ac_${b.id}" data-adcopy="${b.id}" value="${esc(b.ad.copy)}" placeholder="광고 문구" style="flex:1;min-width:0"></div>`:""}</div>`).join("")}</div>`;
+  else body=`<form id="hallf" class="card stack" novalidate><h3>회관 건립 모금 현황 갱신</h3>
+      <label class="check"><input type="checkbox" id="h_dec" ${S.fund.decided?"checked":""}>총동문회 건립 의결 완료 (체크해야 ‘가상 수치’ 표시가 사라짐)</label>
+      <div class="grid2"><div class="fld"><label for="h_goal">목표액(원)</label><input type="number" id="h_goal" value="${S.fund.goal}"></div><div class="fld"><label for="h_raised">모금·약정액(원)</label><input type="number" id="h_raised" value="${S.fund.raised}"></div></div>
+      <div class="fld"><label for="h_people">참여 동문 수</label><input type="number" id="h_people" value="${S.fund.people}"></div>
+      <button class="btn pri" type="submit">저장</button></form>
+    <section class="card"><h3>접수된 약정 ${S.pledges.length}건</h3>${S.pledges.length?`<div class="tablewrap"><table class="t"><tbody>${S.pledges.map(p=>`<tr><td>${esc(p.name)} <span class="muted">${p.cls}회</span></td><td>${esc(p.kind)}</td><td class="n">${wonF(p.amount)}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted" style="margin-top:4px">아직 없습니다.</p>'}</section>`;
+  return `<h2>운영</h2>${seg("ops",[["notice","공지·행사"],["ledger","재정"],["book","광고책자"],["hall","모금"]])}${body}`;
 }
 function csv(){
-  const head=["id","상호","업종","지역","주소","대표자","기수","연락처","영업시간","동문혜택","인증번호","인증만료","마일리지가맹","조회","QR스캔","전화","길찾기"];
-  const rows=S.businesses.map(b=>{const l=S.logs[b.id]||{};return [b.id,b.name,catOf(b.cat).name,b.region,b.addr,b.owner,b.cls,b.phone,b.hours,b.benefit,b.cert?.no||"",b.cert?fmt(b.cert.expires):"",b.mileage?"Y":"N",l.view||0,l.qr||0,l.call||0,l.route||0];});
-  return [head,...rows].map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
+  const head=["id","상호","업종","지역","주소","대표자","기수","연락처","영업시간","동문혜택","인증번호","인증만료","마일리지가맹","광고","조회","QR스캔","전화","길찾기"];
+  const rows=S.businesses.map(b=>{const l=S.logs[b.id]||{};return [b.id,b.name,catOf(b.cat).name,b.region,b.addr,b.owner,b.cls,b.phone,b.hours,b.benefit,b.cert?.no||"",b.cert?fmt(b.cert.expires):"",b.mileage?"Y":"N",b.ad.on?b.ad.size:"",l.view||0,l.qr||0,l.call||0,l.route||0];});
+  return "﻿"+[head,...rows].map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
 }
 function vData(){
-  const all=S.businesses.filter(b=>b.status==="approved");const t=totals();
-  const rows=[["경제인 네트워크","등록 업체 수",all.length+"곳","자동"],["경제인 네트워크","참여 경제인 수",new Set(all.map(b=>b.owner+b.cls)).size+"명","자동"],["홍보사업","QR 접속",t.qr+"회","자동"],["홍보사업","업체 상세 조회",t.view+"회","자동"],["상생사업","전화·길찾기 연결",(t.call+t.route)+"회","자동"],["상생사업","간담회·교류회","운영진 입력","입력"],["후배 지원","멘토링 참여자","3단계","입력"],["재정 운영","후원금·회계 공개","감사 확인 후","입력"]];
-  return `<section class="card"><h3>성과 관리 지표 (기획안 Ⅷ-3)</h3>
-  <table class="t" style="margin-top:6px"><thead><tr><th>분야</th><th>지표</th><th style="text-align:right">현재</th></tr></thead>
-  <tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td></tr>`).join("")}</tbody></table>
-  <p class="muted" style="margin:8px 0 0">방문 통계는 누가 봤는지 저장하지 않고 횟수만 셉니다.</p></section>
-  <section class="card" style="display:flex;flex-direction:column;gap:8px"><h3>데이터 내보내기</h3>
-  <p class="muted" style="margin:0">업체·통계 데이터는 총동문회 자산입니다. 개발사가 바뀌어도 언제든 엑셀(CSV)로 옮길 수 있습니다.</p>
-  <button class="btn dark" id="exp">CSV 보기·복사</button></section>`;
+  const all=S.businesses.filter(b=>b.status==="approved"),t=totals(),pub=S.ledger.filter(l=>l.published);
+  const rows=[["경제인 네트워크","등록 업체 수",all.length+"곳"],["경제인 네트워크","인증 회원",S.members.filter(m=>m.verified).length+"명"],["홍보사업","QR 접속",t.qr+"회"],["홍보사업","광고 참여 업체",S.businesses.filter(b=>b.ad.on).length+"곳"],["상생사업","협업 게시글·댓글",S.posts.length+"·"+S.posts.reduce((a,p)=>a+p.comments.length,0)],["후배 지원","멘토링 매칭·완료",S.mentoring.filter(r=>r.status!=="신청").length+"건"],["재정 운영","공개 재정 내역",pub.length+"/"+S.ledger.length+"건"],["회관 건립","모금 달성률",(S.fund.raised/S.fund.goal*100).toFixed(1)+"%"]];
+  return `<h2>성과·데이터</h2>
+  <section class="card"><h3>성과 관리 지표 (기획안 Ⅷ-3)</h3><div class="tablewrap"><table class="t" style="margin-top:6px"><thead><tr><th>분야</th><th>지표</th><th class="n">현재</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td></tr>`).join("")}</tbody></table></div>
+  <p class="muted" style="margin-top:8px">방문 통계는 누가 봤는지 저장하지 않고 횟수만 셉니다.</p></section>
+  <section class="card stack"><h3>회원·권한 관리</h3><p class="muted">운영진은 승인·공지, 관리자는 권한·재정 공개·데이터 내보내기를 맡습니다.</p>
+    <div class="tablewrap"><table class="t"><thead><tr><th>회원</th><th>권한</th></tr></thead><tbody>${S.members.filter(m=>m.verified).map(m=>`<tr><td>${esc(m.name)} <span class="muted">${m.cls}회</span></td><td><label for="rl_${m.id}" class="sr">권한</label><select class="f" id="rl_${m.id}" data-role="${m.id}">${Object.entries(ROLES).map(([k,l])=>`<option value="${k}" ${m.role===k?"selected":""}>${l}</option>`).join("")}</select></td></tr>`).join("")}</tbody></table></div></section>
+  <section class="card stack"><h3>데이터 내보내기</h3><p class="muted">업체·회원 데이터는 총동문회 자산입니다. 개발사가 바뀌어도 엑셀(CSV)로 옮길 수 있습니다.</p>
+    <div class="grid2"><button class="btn dark" id="expdl">CSV 내려받기</button><button class="btn" id="exp">CSV 보기·복사</button></div></section>
+  <section class="card stack"><h3>시연 데이터</h3><p class="muted">이 기기에 저장된 시연 내용을 처음 상태로 되돌립니다. 이사회 시연 직전에 한 번 눌러 두세요.</p><button class="btn danger" id="reset">시연 데이터 초기화</button></section>`;
 }
 
-/* ---------- 현판 모달 ---------- */
+/* ---------- 현판 ---------- */
 function qrUrl(b){return (ARTIFACT_URL||location.href.split("#")[0])+"#b-"+b.id;}
 function openPlaque(id){
-  const b=S.businesses.find(x=>x.id===id);
-  const m=document.createElement("div");m.className="modal";
-  m.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="인증 현판">
-    <div class="plaque"><div class="t1">남녕고등학교 총동문회 인증</div><div class="t2">남녕인의 집</div><div class="bn">${esc(b.name.replace("(예시) ",""))}</div>
-    <div class="qr" id="qrbox"></div><div class="no">인증번호 ${b.cert.no} · ${fmt(b.cert.expires)}까지</div>
-    <div style="font-size:12px;opacity:.85">QR을 찍으면 업체 정보와 동문 혜택을 볼 수 있습니다</div></div>
-    <p class="muted" style="margin:0">QR 주소: <span style="word-break:break-all">${esc(qrUrl(b))}</span></p>
-    <p class="muted" style="margin:0">실제 버전에서는 인쇄용 PDF(현판 규격)를 내려받습니다.</p>
-    <div class="grid2"><button class="btn" id="pl">${b.plaque?"부착 완료 취소":"부착 완료 표시"}</button><button class="btn dark" id="pv">QR 화면 미리보기</button></div>
-    <button class="btn" id="pc">닫기</button></div>`;
-  $("#app").appendChild(m);
-  try{new QRCode(m.querySelector("#qrbox"),{text:qrUrl(b),width:160,height:160,colorDark:"#14233a",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}
-  catch(e){m.querySelector("#qrbox").innerHTML='<span class="muted">QR 생성 실패</span>';}
-  const close=()=>m.remove();
-  m.querySelector("#pc").onclick=close;m.onclick=e=>{if(e.target===m)close();};
-  m.querySelector("#pl").onclick=()=>{b.plaque=!b.plaque;close();render();toast(b.plaque?"현판 부착 완료로 표시했습니다.":"현판 대기로 되돌렸습니다.");};
-  m.querySelector("#pv").onclick=()=>{close();S.admin=false;openQR(b.id);};
-  m.querySelector("#pc").focus();
+  const b=bizOf(id);
+  modal(`<div class="plaque"><div class="t1">남녕고등학교 총동문회 인증</div><div class="t2">남녕인의 집</div><div class="bn">${esc(b.name.replace("(예시) ",""))}</div>
+    <div class="qr" id="qrbox"></div><div class="no">인증번호 ${b.cert.no} · ${fmt(b.cert.expires)}까지</div><div style="font-size:12px;opacity:.85">QR을 찍으면 업체 정보와 동문 혜택을 볼 수 있습니다</div></div>
+    <p class="muted">QR 주소: <span style="word-break:break-all">${esc(qrUrl(b))}</span></p>
+    <div class="grid2"><button class="btn pri" id="pdl">인쇄용 현판 이미지</button><button class="btn dark" id="pv">QR 화면 미리보기</button></div>
+    <div class="grid2"><button class="btn" id="pl">${b.plaque?"부착 완료 취소":"부착 완료 표시"}</button><button class="btn" id="pc">닫기</button></div>`,(m,close)=>{
+    try{new QRCode(m.querySelector("#qrbox"),{text:qrUrl(b),width:160,height:160,colorDark:"#0b3a5c",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}catch(e){m.querySelector("#qrbox").innerHTML='<span class="muted">QR 생성 실패</span>';}
+    m.querySelector("#pc").onclick=close;
+    m.querySelector("#pl").onclick=()=>{b.plaque=!b.plaque;close();render();toast(b.plaque?"현판 부착 완료로 표시했습니다.":"현판 대기로 되돌렸습니다.");};
+    m.querySelector("#pv").onclick=()=>{close();U.admin=false;openQR(b.id);};
+    m.querySelector("#pdl").onclick=()=>plaquePNG(b,m.querySelector("#qrbox canvas"));
+  });
 }
-function openCSV(){
-  const m=document.createElement("div");m.className="modal";
-  m.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="CSV 데이터"><h3>업체·통계 CSV</h3><label for="csvt" class="muted">엑셀에 붙여넣거나 .csv로 저장하세요.</label><textarea id="csvt" readonly>${esc(csv())}</textarea><div class="grid2"><button class="btn dark" id="cp">복사</button><button class="btn" id="cc">닫기</button></div></div>`;
-  $("#app").appendChild(m);
-  m.querySelector("#cc").onclick=()=>m.remove();m.onclick=e=>{if(e.target===m)m.remove();};
-  m.querySelector("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(csv());toast("복사했습니다.");}catch(e){const t=m.querySelector("#csvt");t.select();toast("텍스트를 선택했습니다. 직접 복사해 주세요.");}};
+function plaquePNG(b,qc){
+  const W=1200,H=1600,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+  x.fillStyle="#0b3a5c";x.fillRect(0,0,W,H);
+  x.strokeStyle="#c9d8e6";x.lineWidth=14;x.strokeRect(30,30,W-60,H-60);x.lineWidth=4;x.strokeRect(66,66,W-132,H-132);
+  x.textAlign="center";const F="'Jua','Malgun Gothic',sans-serif";
+  x.fillStyle="#c9d8e6";x.font=`40px ${F}`;x.fillText("남녕고등학교 총동문회 인증",W/2,230);
+  x.fillStyle="#fff";x.font=`150px ${F}`;x.fillText("남녕인의 집",W/2,420);
+  x.font=`66px ${F}`;x.fillText(b.name.replace("(예시) ",""),W/2,540);
+  x.fillStyle="#fff";x.fillRect(W/2-290,620,580,580);if(qc)x.drawImage(qc,W/2-260,650,520,520);
+  x.fillStyle="#c9d8e6";x.font=`40px ${F}`;x.fillText(`인증번호 ${b.cert.no} · ${fmt(b.cert.expires)}까지`,W/2,1300);
+  x.fillStyle="#fff";x.font=`38px ${F}`;x.fillText("QR을 찍으면 업체 정보와 동문 혜택을 볼 수 있습니다",W/2,1380);
+  x.fillStyle="#c9d8e6";x.font=`34px ${F}`;x.fillText("남녕경제인협의회",W/2,1480);
+  c.toBlob(bl=>{if(bl&&download(`남녕인의집_현판_${b.cert.no}.png`,bl))toast("현판 이미지를 저장했습니다. 인쇄소에 그대로 넘기면 됩니다.");else toast("이 화면에서는 저장이 막혀 있습니다.");},"image/png");
+}
+
+/* ---------- 라우팅·렌더 ---------- */
+function openQR(id){U.detail=id;U.fromQR=true;U.tab="net";U.sub.net="search";log(id,"qr");render();$("#main").scrollTop=0;}
+function openBiz(id){U.detail=id;U.fromQR=false;log(id,"view");S.recent=[id,...S.recent.filter(x=>x!==id)].slice(0,10);render();$("#main").scrollTop=0;}
+function readHash(){const m=/^#b-(\w+)$/.exec(location.hash);if(m&&bizOf(m[1]))openQR(m[1]);}
+window.addEventListener("hashchange",readHash);
+function view(){
+  if(U.admin)return {dash:vDash,approve:vApprove,cert:vCert,ops:vOps,data:vData}[U.adminTab]();
+  if(U.detail==="__reg")return vReg();
+  if(U.detail)return vDetail();
+  return {home:vHome,net:vNet,house:vHouse,act:vAct,hall:vHall,me:vMe,noti:vNotis}[U.tab]();
+}
+function render(){renderTop();renderTabs();$("#main").innerHTML=view();bind();save();}
+
+/* ---------- 이벤트 ---------- */
+function bind(){
+  const m=$("#main"),on=(sel,fn)=>m.querySelectorAll(sel).forEach(e=>e.onclick=()=>fn(e));
+  const val=id=>{const el=$("#"+id);return el?el.value.trim():"";};
+  const onc=(id,fn)=>{const el=$("#"+id);if(el)el.onchange=()=>fn(el);};
+  const onk=(id,fn)=>{const el=$("#"+id);if(el)el.onclick=()=>fn(el);};
+  on("[data-open]",e=>{if(e.dataset.read){const n=S.notis.find(x=>x.id===e.dataset.read);if(n)n.read=true;}openBiz(e.dataset.open);});
+  on("[data-back]",()=>{U.detail=null;render();});
+  on("[data-home]",()=>go("home"));
+  on("[data-goto-me]",()=>go("me"));
+  on("[data-tab-go]",e=>go(e.dataset.tabGo));
+  on("[data-go]",e=>{const [t,k]=e.dataset.go.split(":");go(t,k);});
+  on("[data-sub]",e=>{const [t,k]=e.dataset.sub.split(":");U.sub[t]=k;U.post=null;render();});
+  on("[data-seg]",e=>{const [k,v]=e.dataset.seg.split(":");U.seg[k]=v;render();});
+  on("[data-cat-go]",e=>{U.cat=e.dataset.catGo;U.milOnly=false;U.mapMode=false;go("net","search");});
+  on("[data-cat]",e=>{U.cat=e.dataset.cat;U.mapSel=null;render();});
+  on("[data-map]",e=>{U.mapMode=e.dataset.map==="1";render();});
+  on("[data-go-reg]",()=>{U.detail="__reg";render();m.scrollTop=0;});
+  on("[data-go-join]",()=>{U.admin=false;U.detail=null;U.tab="me";U.join={};render();m.scrollTop=0;});
+  on("[data-quick]",()=>{S.me="m001";U.join=null;render();toast("23회 김도윤(업체 대표)으로 로그인했습니다.");});
+  on("[data-sso]",e=>{U.join={sso:e.dataset.sso};render();toast(`정식 버전에서는 ${e.dataset.sso} 로그인 후 이름·기수만 입력합니다.`);});
+  on("[data-card]",e=>{if(!isMember()){toast("명함은 동문 인증 회원만 볼 수 있습니다.");return;}modal(cardHTML(mem(e.dataset.card))+`<button class="btn" id="cc">닫기</button>`,(mm,close)=>mm.querySelector("#cc").onclick=close);});
+  m.querySelectorAll("[data-pin]").forEach(e=>{const g=()=>{U.mapSel=e.dataset.pin;render();};e.onclick=g;e.onkeydown=k=>{if(k.key==="Enter"||k.key===" "){k.preventDefault();g();}};});
+  const sf=$("#sf");if(sf)sf.onsubmit=e=>{e.preventDefault();U.q=val("q");U.mapMode=false;render();};
+  onc("rg",el=>{U.region=el.value;render();});onc("cl",el=>{U.cls=el.value;render();});onc("so",el=>{U.sort=el.value;render();});
+  onc("co",el=>{U.certOnly=el.checked;render();});onc("mo",el=>{U.milOnly=el.checked;render();});
+  onk("clr",()=>{U.q="";render();});
+  onk("explore",()=>{try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}go("home");});
+  onk("scanhelp",()=>toast("휴대폰 기본 카메라로 현판 QR을 비추면 링크가 뜹니다. 앱 설치는 필요 없습니다."));
+  onk("spon",()=>toast("후원 의사를 접수했습니다. 사무국이 연락드립니다. (시연)"));
+  on("[data-act]",e=>{const b=bizOf(U.detail),a=e.dataset.act;
+    if(a==="call"){log(b.id,"call");if(b.showPhone)location.href="tel:"+b.phone.replace(/-/g,"");toast(`전화 연결: ${b.showPhone?b.phone:"비공개 번호"}`);}
+    else if(a==="route"){log(b.id,"route");toast("정식 버전에서는 네이버 지도 길찾기로 연결됩니다.");}
+    else if(a==="mileage")toast("마일리지 운영 측과 연동 협의 후, 마일리지 앱의 이 가맹점 화면으로 바로 이동합니다.");
+    else if(a==="share"){const u=qrUrl(b);(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("업체 링크를 복사했습니다. 카톡에 붙여 넣으세요."),()=>toast(u));}
+    else{S.favs=S.favs.includes(b.id)?S.favs.filter(x=>x!==b.id):[...S.favs,b.id];render();toast(S.favs.includes(b.id)?"저장했습니다. 마이에서 모아 봅니다.":"저장을 취소했습니다.");}});
+  const book=$("#book");if(book){const step=d=>book.scrollBy({left:d*book.clientWidth,behavior:"smooth"});onk("bprev",()=>step(-1));onk("bnext",()=>step(1));book.onkeydown=k=>{if(k.key==="ArrowRight")step(1);if(k.key==="ArrowLeft")step(-1);};}
+  onk("readall",()=>{S.notis.forEach(n=>n.read=true);render();});
+  // 마이
+  m.querySelectorAll("[data-pref]").forEach(e=>e.onchange=()=>{S.pushPrefs[e.dataset.pref]=e.checked;save();toast(e.checked?"알림을 켰습니다.":"알림을 껐습니다.");});
+  m.querySelectorAll("[data-consent]").forEach(e=>e.onchange=()=>{me().consents[e.dataset.consent]=e.checked;save();toast(e.checked?"명함첩에 공개합니다.":"명함첩에서 내렸습니다.");});
+  onc("showphone",el=>{me().showPhone=el.checked;save();});
+  onc("bpush",async el=>{if(!el.checked){S.browserPush=false;save();return;}
+    if(!("Notification" in window)){el.checked=false;toast("이 브라우저는 알림을 지원하지 않습니다. 홈 화면에 설치한 뒤 다시 켜 보세요.");return;}
+    try{const p=await Notification.requestPermission();S.browserPush=p==="granted";el.checked=S.browserPush;save();toast(S.browserPush?"이 휴대폰으로 알림을 보냅니다.":"알림이 허용되지 않았습니다.");}catch(e){el.checked=false;toast("알림 권한을 요청할 수 없습니다.");}});
+  onk("install",async()=>{if(installEvt){installEvt.prompt();try{await installEvt.userChoice;}catch(e){}installEvt=null;}
+    else toast(/iphone|ipad/i.test(navigator.userAgent)?"사파리 아래쪽 공유 버튼 › ‘홈 화면에 추가’를 누르세요.":"브라우저 메뉴(⋮) › ‘홈 화면에 추가’ 또는 ‘앱 설치’를 누르세요.");});
+  onk("logout",()=>{S.me=null;render();toast("로그아웃했습니다.");});
+  on("[data-joinback]",()=>{U.join=null;render();});
+  onk("sendcode",()=>{U.join.phone=val("j_phone");if(!/^01\d-?\d{3,4}-?\d{4}$/.test(U.join.phone)){$("#jerr").textContent="휴대폰 번호를 확인해 주세요.";return;}U.join.sent=true;render();toast("시연용 인증번호는 123456입니다.");});
+  const joinf=$("#joinf");if(joinf)joinf.onsubmit=e=>{e.preventDefault();const miss=[];
+    if(!U.join.sent)miss.push("인증번호 받기");else if(val("j_code")!=="123456")miss.push("인증번호(123456)");
+    if(!val("j_name"))miss.push("이름");if(!/^\d{1,2}$/.test(val("j_cls")))miss.push("기수(숫자)");if(!$("#j_c1").checked)miss.push("필수 동의");
+    if(miss.length){$("#jerr").textContent="확인해 주세요: "+miss.join(", ");return;}
+    const id=nid("m");S.members.push({id,name:val("j_name"),cls:+val("j_cls"),role:"member",division:val("j_div"),bizId:null,title:"동문",mentor:null,phone:U.join.phone,showPhone:false,verified:false,consents:{privacy:true,profile:$("#j_c2").checked,push:$("#j_c3").checked},requested:new Date(TODAY)});
+    S.me=id;U.join=null;render();toast("신청했습니다. 운영진이 동문 명부와 대조한 뒤 승인합니다.");};
+  const myf=$("#myf");if(myf)myf.onsubmit=e=>{e.preventDefault();const b=bizOf(me().bizId);const old=b.benefit;b.hours=val("mh");b.benefit=val("mb");b.intro=val("mi");
+    if(old!==b.benefit)notify("benefit",`동문 혜택 변경: ${b.name}`,b.benefit,b.id);render();toast("저장했습니다. 업체 화면에 바로 반영됩니다.");};
+  // 등록 신청
+  const regf=$("#regf");if(regf)regf.onsubmit=e=>{e.preventDefault();const miss=[];
+    [["r_name","상호"],["r_addr","주소"],["r_owner","대표자 이름"],["r_cls","졸업 기수"],["r_phone","연락처"]].forEach(([id,l])=>{if(!val(id))miss.push(l);});
+    if(val("r_cls")&&!/^\d{1,2}$/.test(val("r_cls")))miss.push("기수는 숫자로");if(!$("#c1").checked||!$("#c2").checked)miss.push("필수 동의 2개");
+    if(miss.length){$("#rerr").textContent="다음 항목을 확인해 주세요: "+miss.join(", ");return;}
+    const pid=nid("p"),base=val("r_reg")==="서귀포시"?[33.26,126.56]:val("r_reg")==="재경"?[37.55,126.98]:[33.495,126.52];
+    S.pending.push({id:pid,name:val("r_name"),cat:val("r_cat"),region:val("r_reg"),addr:val("r_addr"),lat:base[0]+(Math.random()-.5)*.02,lng:base[1]+(Math.random()-.5)*.04,cls:+val("r_cls"),owner:val("r_owner"),showOwner:$("#s_owner").checked,showClass:$("#s_cls").checked,phone:val("r_phone"),showPhone:$("#s_phone").checked,hours:val("r_hours")||"문의",intro:val("r_intro")||"-",benefit:val("r_benefit")||"-",submitted:new Date(TODAY),checks:{alumni:false,info:false},by:S.me});
+    S.myApps.push({pid,name:val("r_name"),state:"검토 중"});U.detail=null;U.tab="me";render();toast("접수했습니다. 운영진 화면 › 승인에서 확인할 수 있습니다.");};
+  // 약정·멘토링·게시판
+  const givef=$("#givef");if(givef)givef.onsubmit=e=>{e.preventDefault();const n=val("g_n"),c=val("g_c");
+    if(!n||!/^\d{1,2}$/.test(c)){$("#gerr").textContent="이름과 기수(숫자)를 확인해 주세요.";return;}
+    const amt=+document.querySelector('input[name=g_a]:checked').value;
+    S.fund.raised+=amt;S.fund.people++;S.fund.donors.unshift({name:$("#g_p").checked?n:"익명 동문",cls:+c,amt});
+    S.pledges.push({id:nid("g"),name:n,cls:+c,amount:amt,kind:val("g_k"),at:new Date(TODAY)});
+    U.sub.hall="fund";render();toast(`${won(amt)} 약정 감사합니다. 모금 현황에 반영했습니다.`);};
+  const mentf=$("#mentf");if(mentf)mentf.onsubmit=e=>{e.preventDefault();const miss=[];if(!val("mt_name"))miss.push("이름");if(!val("mt_msg"))miss.push("상담 내용");if(!$("#mt_c").checked)miss.push("필수 동의");
+    if(val("mt_kind")==="재학생"&&!$("#mt_g").checked)miss.push("보호자·교사 확인");
+    if(miss.length){$("#mterr").textContent="확인해 주세요: "+miss.join(", ");return;}
+    S.mentoring.unshift({id:nid("r"),kind:val("mt_kind"),name:val("mt_name"),field:val("mt_field"),msg:val("mt_msg"),mentor:null,status:"신청",at:new Date(TODAY),guardian:$("#mt_g").checked,mine:true});render();toast("신청했습니다. 운영진이 멘토를 연결하면 알려드립니다.");};
+  on("[data-post]",e=>{U.post=e.dataset.post;render();m.scrollTop=0;});
+  on("[data-postback]",()=>{U.post=null;render();});
+  onk("newpost",()=>modal(`<h3>새 제안 올리기</h3><form id="pf" class="stack" novalidate><div class="fld"><label for="pf_t">종류</label><select id="pf_t"><option>협업</option><option>구인</option><option>견적</option></select></div>
+    <div class="fld"><label for="pf_title">제목</label><input type="text" id="pf_title"></div><div class="fld"><label for="pf_body">내용</label><textarea id="pf_body"></textarea></div>
+    <div class="grid2"><button type="button" class="btn" id="pfc">취소</button><button class="btn pri" type="submit">올리기</button></div></form>`,(mm,close)=>{
+      mm.querySelector("#pfc").onclick=close;mm.querySelector("#pf").onsubmit=ev=>{ev.preventDefault();const t=mm.querySelector("#pf_title").value.trim(),bd=mm.querySelector("#pf_body").value.trim();if(!t||!bd){toast("제목과 내용을 입력해 주세요.");return;}
+      S.posts.unshift({id:nid("t"),type:mm.querySelector("#pf_t").value,title:t,body:bd,author:S.me,at:new Date(TODAY),comments:[]});close();render();toast("게시했습니다.");};}));
+  const cmtf=$("#cmtf");if(cmtf)cmtf.onsubmit=e=>{e.preventDefault();const t=val("cmt");if(!t)return;S.posts.find(p=>p.id===U.post).comments.push({by:S.me,text:t,at:new Date(TODAY)});render();};
+  const cq=$("#cq");if(cq)cq.oninput=()=>{U.cardQ=cq.value;const pos=cq.selectionStart;render();const n=$("#cq");n.focus();n.setSelectionRange(pos,pos);};
+  onc("cd",el=>{U.cardDiv=el.value;render();});
+  // 운영진: 승인
+  m.querySelectorAll("[data-chk]").forEach(e=>e.onchange=()=>{const [id,k]=e.dataset.chk.split(":");S.pending.find(p=>p.id===id).checks[k]=e.checked;render();});
+  on("[data-reject]",e=>openReject(e.dataset.reject));
+  on("[data-approve]",e=>{const p=S.pending.find(x=>x.id===e.dataset.approve);const n=S.businesses.filter(b=>b.cert).length+1;
+    const b={...p,id:nid("b"),status:"approved",mileage:false,created:new Date(TODAY),plaque:false,ad:{on:false,size:"반면",copy:""},cert:cert("NN-2027-"+String(n).padStart(3,"0"),0)};
+    delete b.checks;delete b.submitted;delete b.by;S.businesses.push(b);S.pending=S.pending.filter(x=>x.id!==p.id);
+    const a=S.myApps.find(x=>x.pid===p.id);if(a)a.state="승인";if(p.by){const o=mem(p.by);if(o){o.bizId=b.id;if(o.role==="member")o.role="owner";}}
+    notify("biz",`새 남녕인의 집: ${b.name}`,`${catOf(b.cat).name} · ${b.region} · ${b.benefit}`,b.id);render();openPlaque(b.id);toast(`승인했습니다. 인증번호 ${b.cert.no}`);});
+  on("[data-mok]",e=>{const x=mem(e.dataset.mok);x.verified=true;if(x.id===S.me)S.notis.unshift({id:nid("x"),kind:"event",title:"동문 인증이 완료되었습니다",body:"회원 전용 기능을 모두 쓸 수 있습니다.",at:new Date(),read:false,link:null});render();toast(`${x.name} ${x.cls}회 동문 확인을 승인했습니다.`);});
+  on("[data-mreject]",e=>{const x=mem(e.dataset.mreject);S.members=S.members.filter(y=>y.id!==x.id);if(S.me===x.id)S.me=null;render();toast("반려했습니다. 개인정보는 파기됩니다.");});
+  on("[data-match]",e=>{const r=S.mentoring.find(x=>x.id===e.dataset.match);r.mentor=$("#ms_"+r.id).value;r.status="매칭";render();toast(`${mem(r.mentor).name} 멘토와 연결했습니다.`);});
+  on("[data-done]",e=>{const r=S.mentoring.find(x=>x.id===e.dataset.done);r.status="완료";render();toast("상담 완료로 처리했습니다.");});
+  // 인증·QR
+  on("[data-plaque]",e=>openPlaque(e.dataset.plaque));
+  on("[data-renew]",e=>{const b=bizOf(e.dataset.renew);const x=new Date(b.cert.expires);x.setFullYear(x.getFullYear()+1);b.cert.expires=x;render();toast(`${fmt(x)}까지 갱신했습니다.`);});
+  on("[data-revoke]",e=>{const b=bizOf(e.dataset.revoke);modal(`<h3>${esc(b.name)} 인증 해지</h3><p>폐업·정보 불일치 등으로 인증을 해지합니다. 지도에는 일반 등록 업체로 남고, 현판 QR에는 인증 표시가 사라집니다.</p><div class="grid2"><button class="btn" id="rc">취소</button><button class="btn danger" id="ro">해지</button></div>`,(mm,close)=>{mm.querySelector("#rc").onclick=close;mm.querySelector("#ro").onclick=()=>{b.cert=null;b.plaque=false;close();render();toast("인증을 해지했습니다.");};});});
+  // 운영
+  const ntf=$("#ntf");if(ntf)ntf.onsubmit=e=>{e.preventDefault();if(!val("nt_title")){toast("제목을 입력해 주세요.");return;}
+    const n={id:nid("n"),tag:val("nt_tag"),date:val("nt_date")||fmt(TODAY),title:val("nt_title"),body:val("nt_body"),place:val("nt_place")};S.notices.unshift(n);
+    if($("#nt_push").checked)notify("event",`[${n.tag}] ${n.title}`,n.date+(n.place?` · ${n.place}`:""),null);render();toast("등록했습니다. 활동현황 › 공지에 바로 보입니다.");};
+  on("[data-ndel]",e=>{S.notices=S.notices.filter(n=>n.id!==e.dataset.ndel);render();});
+  const lgf=$("#lgf");if(lgf)lgf.onsubmit=e=>{e.preventDefault();const a=+val("lg_amt");if(!(a>0)||!val("lg_memo")){toast("금액과 내용을 입력해 주세요.");return;}
+    S.ledger.push({id:nid("l"),date:new Date(TODAY),type:val("lg_type"),purpose:val("lg_pur"),amount:a,memo:val("lg_memo"),evidence:val("lg_ev"),audited:false,published:false});render();toast("입력했습니다. 감사 확인 후 공개할 수 있습니다.");};
+  m.querySelectorAll("[data-aud]").forEach(e=>e.onchange=()=>{const l=S.ledger.find(x=>x.id===e.dataset.aud);l.audited=e.checked;if(!e.checked)l.published=false;render();});
+  m.querySelectorAll("[data-pub]").forEach(e=>e.onchange=()=>{S.ledger.find(x=>x.id===e.dataset.pub).published=e.checked;render();toast(e.checked?"회관건립 › 재정공개에 올렸습니다.":"공개를 내렸습니다.");});
+  m.querySelectorAll("[data-adon]").forEach(e=>e.onchange=()=>{bizOf(e.dataset.adon).ad.on=e.checked;render();});
+  m.querySelectorAll("[data-adsize]").forEach(e=>e.onchange=()=>{bizOf(e.dataset.adsize).ad.size=e.value;save();});
+  m.querySelectorAll("[data-adcopy]").forEach(e=>e.onchange=()=>{bizOf(e.dataset.adcopy).ad.copy=e.value;save();toast("광고 문구를 저장했습니다.");});
+  const hallf=$("#hallf");if(hallf)hallf.onsubmit=e=>{e.preventDefault();S.fund.decided=$("#h_dec").checked;S.fund.goal=+val("h_goal")||S.fund.goal;S.fund.raised=+val("h_raised")||0;S.fund.people=+val("h_people")||0;render();toast("모금 현황을 저장했습니다.");};
+  // 데이터
+  m.querySelectorAll("[data-role]").forEach(e=>e.onchange=()=>{mem(e.dataset.role).role=e.value;save();toast("권한을 바꿨습니다.");});
+  onk("expdl",()=>{if(download("남녕경제인협의회_업체데이터.csv",new Blob([csv()],{type:"text/csv;charset=utf-8"})))toast("CSV를 내려받았습니다. 엑셀에서 열 수 있습니다.");else openCSV();});
+  onk("exp",openCSV);
+  onk("reset",()=>modal(`<h3>시연 데이터 초기화</h3><p>이 기기에서 입력한 신청·승인·글·약정이 모두 지워지고 처음 예시 상태로 돌아갑니다.</p><div class="grid2"><button class="btn" id="rc">취소</button><button class="btn danger" id="ro">초기화</button></div>`,(mm,close)=>{mm.querySelector("#rc").onclick=close;mm.querySelector("#ro").onclick=()=>{try{localStorage.removeItem(VER);}catch(e){}S=seed();close();U.adminTab="dash";render();toast("처음 상태로 되돌렸습니다.");};}));
 }
 function openReject(id){
   const p=S.pending.find(x=>x.id===id);
-  const m=document.createElement("div");m.className="modal";
-  m.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="반려 사유"><h3>${esc(p.name)} 반려</h3>
-  <div class="fld" style="display:flex;flex-direction:column;gap:4px"><label for="rr">사유</label><select id="rr" class="f"><option>동문 운영 여부 확인 불가</option><option>사업자 정보 불일치</option><option>제출 서류 보완 필요</option><option>인증 기준(공동·가족 운영 범위) 미충족</option></select></div>
-  <div class="grid2"><button class="btn" id="rc">취소</button><button class="btn pri" id="ro">반려 처리</button></div></div>`;
-  $("#app").appendChild(m);
-  m.querySelector("#rc").onclick=()=>m.remove();
-  m.querySelector("#ro").onclick=()=>{const reason=m.querySelector("#rr").value;S.pending=S.pending.filter(x=>x.id!==id);const a=S.myApps.find(x=>x.pid===id);if(a){a.state="반려";a.reason=reason;}m.remove();render();toast("반려했습니다. 신청자에게 사유가 안내됩니다.");};
+  modal(`<h3>${esc(p.name)} 반려</h3><div class="fld"><label for="rr">사유</label><select id="rr" class="f"><option>동문 운영 여부 확인 불가</option><option>사업자 정보 불일치</option><option>제출 서류 보완 필요</option><option>인증 기준(공동·가족 운영 범위) 미충족</option></select></div>
+  <div class="grid2"><button class="btn" id="rc">취소</button><button class="btn pri" id="ro">반려 처리</button></div>`,(mm,close)=>{
+    mm.querySelector("#rc").onclick=close;
+    mm.querySelector("#ro").onclick=()=>{const reason=mm.querySelector("#rr").value;S.pending=S.pending.filter(x=>x.id!==id);const a=S.myApps.find(x=>x.pid===id);if(a){a.state="반려";a.reason=reason;}close();render();toast("반려했습니다. 신청자에게 사유가 안내됩니다.");};});
 }
+function openCSV(){
+  modal(`<h3>업체·통계 CSV</h3><label for="csvt" class="muted">엑셀에 붙여넣거나 .csv로 저장하세요.</label><textarea class="code" id="csvt" readonly>${esc(csv())}</textarea><div class="grid2"><button class="btn dark" id="cp">복사</button><button class="btn" id="cc">닫기</button></div>`,(mm,close)=>{
+    mm.querySelector("#cc").onclick=close;
+    mm.querySelector("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(csv());toast("복사했습니다.");}catch(e){mm.querySelector("#csvt").select();toast("텍스트를 선택했습니다. 직접 복사해 주세요.");}};});
+}
+$("#mode").onclick=()=>{U.admin=!U.admin;U.detail=null;U.fromQR=false;render();$("#main").scrollTop=0;};
 
-/* ---------- 라우팅·이벤트 ---------- */
-function openQR(id){S.detail=id;S.fromQR=true;S.tab="find";log(id,"qr");render();$("#main").scrollTop=0;}
-function readHash(){const m=/^#b-(\w+)$/.exec(location.hash);if(m&&S.businesses.some(b=>b.id===m[1]))openQR(m[1]);}
-window.addEventListener("hashchange",readHash);
-
-function render(){
-  renderTop();renderTabs();
-  const main=$("#main");let html;
-  if(S.admin){html={dash:vDash,approve:vApprove,cert:vCert,data:vData}[S.adminTab]();}
-  else if(S.detail==="__reg")html=vReg();
-  else if(S.detail)html=vDetail();
-  else html={home:vHome,find:vFind,house:vHouse,news:vNews,me:vMe}[S.tab]();
-  main.innerHTML=html;bind();
+/* ---------- 자가 점검 (#selftest) ---------- */
+function selftest(){
+  const errs=[];const t=(name,fn)=>{try{fn();render();}catch(e){errs.push(name+": "+e.message);}};
+  t("home",()=>{U.admin=false;U.tab="home";});
+  SECTIONS.forEach(x=>x.subs.forEach(([k])=>t(x.id+"/"+k+" 비회원",()=>{U.tab=x.id;U.sub[x.id]=k;U.detail=null;})));
+  t("map",()=>{U.tab="net";U.sub.net="search";U.mapMode=true;});U.mapMode=false;
+  t("detail",()=>{U.detail="b001";});t("reg",()=>{U.detail="__reg";});U.detail=null;
+  t("me guest",()=>{U.tab="me";});t("join",()=>{U.join={sent:true};});U.join=null;t("noti",()=>{U.tab="noti";});
+  S.me="m001";
+  SECTIONS.forEach(x=>x.subs.forEach(([k])=>t(x.id+"/"+k+" 회원",()=>{U.tab=x.id;U.sub[x.id]=k;})));
+  t("post",()=>{U.tab="net";U.sub.net="collab";U.post="t001";});U.post=null;t("me",()=>{U.tab="me";});
+  U.admin=true;["dash","cert","data"].forEach(k=>t("admin "+k,()=>{U.adminTab=k;}));
+  ["biz","member","mentor"].forEach(s=>t("approve "+s,()=>{U.adminTab="approve";U.seg.approve=s;}));
+  ["notice","ledger","book","hall"].forEach(s=>t("ops "+s,()=>{U.adminTab="ops";U.seg.ops=s;}));
+  t("plaque",()=>{openPlaque("b001");});
+  document.title="SELFTEST "+(errs.length?"FAIL "+errs.join(" | "):"OK");
 }
-function bind(){
-  const m=$("#main");
-  m.querySelectorAll("[data-open]").forEach(e=>e.onclick=()=>{S.detail=e.dataset.open;S.fromQR=false;log(S.detail,"view");render();m.scrollTop=0;});
-  m.querySelectorAll("[data-back]").forEach(e=>e.onclick=()=>{S.detail=null;render();});
-  m.querySelectorAll("[data-tab-go]").forEach(e=>e.onclick=()=>{S.tab=e.dataset.tabGo;render();});
-  m.querySelectorAll("[data-cat-go]").forEach(e=>e.onclick=()=>{S.cat=e.dataset.catGo;S.tab="find";S.mapMode=false;render();});
-  m.querySelectorAll("[data-cat]").forEach(e=>e.onclick=()=>{S.cat=e.dataset.cat;S.mapSel=null;render();});
-  m.querySelectorAll("[data-map]").forEach(e=>e.onclick=()=>{S.mapMode=e.dataset.map==="1";render();});
-  m.querySelectorAll("[data-go-reg]").forEach(e=>e.onclick=()=>{S.detail="__reg";render();m.scrollTop=0;});
-  m.querySelectorAll("[data-pin]").forEach(e=>{const go=()=>{S.mapSel=e.dataset.pin;render();};e.onclick=go;e.onkeydown=k=>{if(k.key==="Enter"||k.key===" "){k.preventDefault();go();}};});
-  const rg=$("#rg");if(rg)rg.onchange=()=>{S.region=rg.value;render();};
-  const so=$("#so");if(so)so.onchange=()=>{S.sort=so.value;render();};
-  const co=$("#co");if(co)co.onchange=()=>{S.certOnly=co.checked;render();};
-  const clr=$("#clr");if(clr)clr.onclick=()=>{S.q="";render();};
-  const ex=$("#explore");if(ex)ex.onclick=()=>{S.fromQR=false;S.detail=null;S.tab="home";try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}render();};
-  m.querySelectorAll("[data-act]").forEach(e=>e.onclick=()=>{const b=S.businesses.find(x=>x.id===S.detail);const a=e.dataset.act;
-    if(a==="call"){log(b.id,"call");toast(`전화 연결: ${b.showPhone?b.phone:"비공개 번호"} (실제 버전에서 바로 걸림)`);}
-    else if(a==="route"){log(b.id,"route");toast("실제 버전에서는 네이버 지도 길찾기로 연결됩니다.");}
-    else{S.favs.has(b.id)?S.favs.delete(b.id):S.favs.add(b.id);render();toast(S.favs.has(b.id)?"저장했습니다.":"저장을 취소했습니다.");}});
-  const myf=$("#myf");if(myf)myf.onsubmit=e=>{e.preventDefault();const b=S.businesses.find(x=>x.id===S.myBizId);b.hours=$("#mh").value.trim();b.benefit=$("#mb").value.trim();b.intro=$("#mi").value.trim();toast("저장했습니다. 업체 화면에 바로 반영됩니다.");};
-  const regf=$("#regf");if(regf)regf.onsubmit=e=>{e.preventDefault();
-    const v=id=>$("#"+id).value.trim();const miss=[];
-    [["r_name","상호"],["r_addr","주소"],["r_owner","대표자 이름"],["r_cls","졸업 기수"],["r_phone","연락처"]].forEach(([id,l])=>{if(!v(id))miss.push(l);});
-    if(v("r_cls")&&!/^\d{1,2}$/.test(v("r_cls")))miss.push("기수는 숫자로");
-    if(!$("#c1").checked||!$("#c2").checked)miss.push("필수 동의 2개");
-    if(miss.length){$("#rerr").textContent="다음 항목을 확인해 주세요: "+miss.join(", ");return;}
-    const pid="p"+Date.now();
-    const base=v("r_reg")==="서귀포시"?[33.26,126.56]:v("r_reg")==="재경"?[37.55,126.98]:[33.495,126.52];
-    S.pending.push({id:pid,name:v("r_name"),cat:v("r_cat"),region:v("r_reg"),addr:v("r_addr"),lat:base[0]+(Math.random()-.5)*.02,lng:base[1]+(Math.random()-.5)*.04,cls:+v("r_cls"),owner:v("r_owner"),showOwner:$("#s_owner").checked,showClass:$("#s_cls").checked,phone:v("r_phone"),showPhone:$("#s_phone").checked,hours:v("r_hours")||"문의",intro:v("r_intro")||"-",benefit:v("r_benefit")||"-",submitted:new Date(TODAY),checks:{alumni:false,info:false}});
-    S.myApps.push({pid,name:v("r_name"),state:"검토 중"});
-    S.detail=null;S.tab="me";render();toast("신청서를 접수했습니다. 운영진 화면 › 신청 승인에서 확인할 수 있습니다.");};
-  m.querySelectorAll("[data-chk]").forEach(e=>e.onchange=()=>{const [id,k]=e.dataset.chk.split(":");S.pending.find(p=>p.id===id).checks[k]=e.checked;render();});
-  m.querySelectorAll("[data-reject]").forEach(e=>e.onclick=()=>openReject(e.dataset.reject));
-  m.querySelectorAll("[data-approve]").forEach(e=>e.onclick=()=>{
-    const p=S.pending.find(x=>x.id===e.dataset.approve);
-    const n=S.businesses.filter(b=>b.cert).length+1;
-    const b={...p,id:"b"+String(S.businesses.length+1).padStart(3,"0"),status:"approved",mileage:false,created:new Date(TODAY),plaque:false,cert:C("NN-2027-"+String(n).padStart(3,"0"),0)};
-    delete b.checks;delete b.submitted;
-    S.businesses.push(b);S.pending=S.pending.filter(x=>x.id!==p.id);
-    const a=S.myApps.find(x=>x.pid===p.id);if(a)a.state="승인";
-    render();openPlaque(b.id);toast(`승인했습니다. 인증번호 ${b.cert.no}`);});
-  m.querySelectorAll("[data-plaque]").forEach(e=>e.onclick=()=>openPlaque(e.dataset.plaque));
-  const exp=$("#exp");if(exp)exp.onclick=openCSV;
-}
-render();
-readHash();
+if(location.hash==="#selftest"){try{localStorage.removeItem(VER);}catch(e){}S=seed();selftest();}
+else{render();readHash();}
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script>
 </body>
 </html>
